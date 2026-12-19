@@ -25,6 +25,10 @@ pnpm typecheck   # tsc only
 
 `model.json` and `dict.tsv` live in `public/`. The dev server serves them and the page fetches them. The build embeds both, together with the JS and CSS, in `dist/index.html` (about 4.7 MB, 1.4 MB gzipped), which works served from anywhere or opened straight from disk. Opened from disk, the pages are at `#/`, `#/explore` and `#/play?level=N`. Only the Google Fonts stylesheet is still loaded from the web, and without it the page falls back to Georgia and the system font.
 
+### GitHub Pages
+
+`.github/workflows/pages.yml` builds the site and deploys `dist/` to GitHub Pages on every push to `main`. You can also run it by hand from the Actions tab. It copies `index.html` to `404.html` too, so a reload on `/explore` or `/play?level=N` still loads the app. One-time setup: in the repo's Settings → Pages, set Source to "GitHub Actions". The site is then at `https://<user>.github.io/Fontics/`.
+
 ## Training scripts
 
 The Python scripts build the two data files in `public/`:
