@@ -1,0 +1,140 @@
+{
+  "id": 37,
+  "title": "Fantasy creatures",
+  "width": 16,
+  "height": 13,
+  "grid": [
+    "........ogre....",
+    ".......w.h......",
+    ".....unicorn....",
+    "..v....z.s......",
+    "..a..giant.t....",
+    "..m..o.r...r....",
+    "..p..b.dragon...",
+    "..i..l.....l....",
+    "mermaid...elf...",
+    "..e..n......a...",
+    "...........witch",
+    "............r...",
+    "............y..."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 8,
+      "answer": "ogre",
+      "clue": "owggour",
+      "hint": "Brutish giant"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "unicorn",
+      "clue": "ewnneecorenn",
+      "hint": "Horse with one horn"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "giant",
+      "clue": "gyeonnt",
+      "hint": "Huge being from beanstalk country"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 6,
+      "col": 7,
+      "answer": "dragon",
+      "clue": "drrahgueene",
+      "hint": "Fire-breathing beast"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "mermaid",
+      "clue": "mearrmmaied",
+      "hint": "Half woman, half fish"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 8,
+      "col": 10,
+      "answer": "elf",
+      "clue": "alefe",
+      "hint": "Santa's helper"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 10,
+      "col": 11,
+      "answer": "witch",
+      "clue": "whoutch",
+      "hint": "Woman on a broomstick"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "ghost",
+      "clue": "gouceed",
+      "hint": "Spirit that says \"boo\""
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "wizard",
+      "clue": "uasrd",
+      "hint": "Man who casts spells"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "vampire",
+      "clue": "vacmpawr",
+      "hint": "Creature that drinks blood"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "goblin",
+      "clue": "galbleinne",
+      "hint": "Ugly little mischief-maker"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 4,
+      "col": 11,
+      "answer": "troll",
+      "clue": "ptwroughle",
+      "hint": "Creature under a bridge"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 8,
+      "col": 12,
+      "answer": "fairy",
+      "clue": "phoewray",
+      "hint": "Tiny winged being"
+    }
+  ]
+}

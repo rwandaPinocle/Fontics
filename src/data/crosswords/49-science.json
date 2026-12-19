@@ -1,0 +1,139 @@
+{
+  "id": 49,
+  "title": "Science",
+  "width": 13,
+  "height": 12,
+  "grid": [
+    ".....cell....",
+    ".......a.....",
+    "..microscope.",
+    "....h..e.x.x.",
+    ".a..energy.p.",
+    ".t..m....g.e.",
+    "fossil.theory",
+    ".m..c....n.i.",
+    "..gravity..m.",
+    "..e.l......e.",
+    "..r........n.",
+    "..m...magnet."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 5,
+      "answer": "cell",
+      "clue": "psull",
+      "hint": "Smallest unit of life"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "microscope",
+      "clue": "maekkrescopp",
+      "hint": "Tool for seeing tiny things"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "energy",
+      "clue": "arnnardy",
+      "hint": "Ability to do work"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "answer": "fossil",
+      "clue": "phohoscall",
+      "hint": "Ancient remains in rock"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 6,
+      "col": 7,
+      "answer": "theory",
+      "clue": "theawry",
+      "hint": "Explanation in science"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "gravity",
+      "clue": "greahveaitee",
+      "hint": "Force that pulls things down"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 11,
+      "col": 6,
+      "answer": "magnet",
+      "clue": "mahgunthaed",
+      "hint": "It attracts iron"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "laser",
+      "clue": "layezzur",
+      "hint": "Beam of focused light"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "chemical",
+      "clue": "queemacole",
+      "hint": "Substance used in a lab"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "oxygen",
+      "clue": "aucssaginne",
+      "hint": "Gas we breathe"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 11,
+      "answer": "experiment",
+      "clue": "expurimindt",
+      "hint": "Test in a lab"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "atom",
+      "clue": "ahttimme",
+      "hint": "Smallest unit of an element"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 8,
+      "col": 2,
+      "answer": "germ",
+      "clue": "giyrmm",
+      "hint": "Tiny bug that makes you sick"
+    }
+  ]
+}

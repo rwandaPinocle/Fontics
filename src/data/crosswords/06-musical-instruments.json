@@ -1,0 +1,137 @@
+{
+  "id": 6,
+  "title": "Musical instruments",
+  "width": 14,
+  "height": 10,
+  "grid": [
+    "......h.v....o",
+    "....clarinet.r",
+    "flute.r.o..r.g",
+    "....l.p.l.tuba",
+    "..b.l...i..m.n",
+    ".saxophone.p..",
+    "..n..i.....e.d",
+    "..j..a..guitar",
+    "..o..n.......u",
+    ".....o.......m"
+  ],
+  "entries": [
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "clarinet",
+      "clue": "kleerrinaed",
+      "hint": "Black woodwind with a single reed"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "flute",
+      "clue": "flleote",
+      "hint": "Woodwind you blow across"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 10,
+      "answer": "tuba",
+      "clue": "teoubu",
+      "hint": "Biggest brass instrument"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "saxophone",
+      "clue": "salquesephogn",
+      "hint": "Curvy brass-bodied jazz instrument"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 7,
+      "col": 8,
+      "answer": "guitar",
+      "clue": "ghettiswr",
+      "hint": "Six-stringed instrument you strum"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "harp",
+      "clue": "heahrepe",
+      "hint": "Big triangle of strings, played by angels"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "violin",
+      "clue": "vighullinne",
+      "hint": "Small stringed instrument played with a bow"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 13,
+      "answer": "organ",
+      "clue": "orrguhant",
+      "hint": "Instrument with pipes in a church"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "cello",
+      "clue": "tcheallho",
+      "hint": "Large instrument held between the knees"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 11,
+      "answer": "trumpet",
+      "clue": "trompeytte",
+      "hint": "Brass instrument with three valves"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "banjo",
+      "clue": "buahindgeo",
+      "hint": "Twangy instrument of bluegrass"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "piano",
+      "clue": "peoahntoa",
+      "hint": "Instrument with 88 keys"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 6,
+      "col": 13,
+      "answer": "drum",
+      "clue": "drreoum",
+      "hint": "You hit it with sticks"
+    }
+  ]
+}

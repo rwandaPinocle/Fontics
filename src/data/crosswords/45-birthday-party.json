@@ -1,0 +1,143 @@
+{
+  "id": 45,
+  "title": "Birthday party",
+  "width": 10,
+  "height": 16,
+  "grid": [
+    "....song..",
+    "...c...u..",
+    "..candle..",
+    "...k...s..",
+    "...e...t..",
+    ".....wish.",
+    "........a.",
+    ".....party",
+    ".......i..",
+    ".......b..",
+    "...g.c.b..",
+    "..balloon.",
+    ".c.m.o.n..",
+    ".a.e.w....",
+    "present...",
+    ".d........"
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 4,
+      "answer": "song",
+      "clue": "sarng",
+      "hint": "\"Happy Birthday to You,\" for one"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "candle",
+      "clue": "calgedall",
+      "hint": "Blow it out and make a wish"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "wish",
+      "clue": "whpeache",
+      "hint": "What you make when you blow out the candles"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "party",
+      "clue": "phoortte",
+      "hint": "Celebration"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 11,
+      "col": 2,
+      "answer": "balloon",
+      "clue": "bahlleewnne",
+      "hint": "Inflated decoration"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 14,
+      "col": 0,
+      "answer": "present",
+      "clue": "prehzeuned",
+      "hint": "Wrapped gift"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "guests",
+      "clue": "giessttests",
+      "hint": "People you invite"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "cake",
+      "clue": "chaiq",
+      "hint": "Dessert with candles"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "hat",
+      "clue": "jahtt",
+      "hint": "Pointy party ___"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 7,
+      "col": 7,
+      "answer": "ribbon",
+      "clue": "wribuhagn",
+      "hint": "Bow on a gift"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 10,
+      "col": 3,
+      "answer": "games",
+      "clue": "guaymnes",
+      "hint": "Party activities"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 10,
+      "col": 5,
+      "answer": "clown",
+      "clue": "kellaund",
+      "hint": "Party entertainer with a red nose"
+    },
+    {
+      "number": 12,
+      "direction": "down",
+      "row": 12,
+      "col": 1,
+      "answer": "card",
+      "clue": "quahired",
+      "hint": "Greeting with a message"
+    }
+  ]
+}

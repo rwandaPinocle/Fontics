@@ -1,0 +1,143 @@
+{
+  "id": 24,
+  "title": "Feelings",
+  "width": 11,
+  "height": 16,
+  "grid": [
+    "........j..",
+    ".....lonely",
+    "........a..",
+    "....a...l..",
+    "....nervous",
+    "....g...u.a",
+    "..surprised",
+    "....y....x.",
+    ".........c.",
+    ".....h...i.",
+    "...c.a...t.",
+    "...a.p.b.e.",
+    "...l.proud.",
+    "grumpy.r...",
+    ".......e...",
+    "..afraid..."
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "lonely",
+      "clue": "liohnallay",
+      "hint": "Wishing you had company"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "nervous",
+      "clue": "gnurrvehace",
+      "hint": "Jittery before a test"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "surprised",
+      "clue": "cirpewrizede",
+      "hint": "Caught off guard"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 12,
+      "col": 5,
+      "answer": "proud",
+      "clue": "pereaoed",
+      "hint": "Pleased with what you did"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 13,
+      "col": 0,
+      "answer": "grumpy",
+      "clue": "guarumbpeea",
+      "hint": "In a bad mood"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 15,
+      "col": 2,
+      "answer": "afraid",
+      "clue": "auvretd",
+      "hint": "Feeling scared"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "jealous",
+      "clue": "djseslais",
+      "hint": "Wanting what someone else has"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "angry",
+      "clue": "angguerray",
+      "hint": "Feeling mad"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 4,
+      "col": 10,
+      "answer": "sad",
+      "clue": "cahed",
+      "hint": "Feeling down"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "excited",
+      "clue": "exciedoudd",
+      "hint": "Thrilled about what's coming"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 9,
+      "col": 5,
+      "answer": "happy",
+      "clue": "whalppey",
+      "hint": "Feeling joyful"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 10,
+      "col": 3,
+      "answer": "calm",
+      "clue": "chemb",
+      "hint": "Peaceful and relaxed"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 11,
+      "col": 7,
+      "answer": "bored",
+      "clue": "beaugherd",
+      "hint": "Feeling there's nothing to do"
+    }
+  ]
+}

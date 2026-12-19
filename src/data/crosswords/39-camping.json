@@ -1,0 +1,138 @@
+{
+  "id": 39,
+  "title": "Camping",
+  "width": 16,
+  "height": 11,
+  "grid": [
+    ".b..........c...",
+    "campfire..f.a...",
+    ".c..l.....i.b...",
+    ".k.map...trail..",
+    ".p..s.l...e.n...",
+    "marshmallow.....",
+    ".c..l.n...o..c..",
+    ".k..i.t..compass",
+    "....g.e...d..n..",
+    "....h.r......o..",
+    "....tent..hike.."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "campfire",
+      "clue": "champpughir",
+      "hint": "Blaze to roast marshmallows over"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "map",
+      "clue": "mealp",
+      "hint": "Guide to the trail"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 9,
+      "answer": "trail",
+      "clue": "tiraell",
+      "hint": "Path through the woods"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "marshmallow",
+      "clue": "maaorsciomeloe",
+      "hint": "Gooey treat on a stick"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 7,
+      "col": 9,
+      "answer": "compass",
+      "clue": "qummpeiss",
+      "hint": "It points north"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 10,
+      "col": 4,
+      "answer": "tent",
+      "clue": "pteindt",
+      "hint": "Shelter you pitch"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 10,
+      "col": 10,
+      "answer": "hike",
+      "clue": "higque",
+      "hint": "Long walk"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "backpack",
+      "clue": "bahqueppeacche",
+      "hint": "Bag on a hiker's back"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 12,
+      "answer": "cabin",
+      "clue": "keabucne",
+      "hint": "Small wooden house in the woods"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "flashlight",
+      "clue": "flashelleuydt",
+      "hint": "Battery-powered torch"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 10,
+      "answer": "firewood",
+      "clue": "fyerrwued",
+      "hint": "Logs for the blaze"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "lantern",
+      "clue": "lainteernn",
+      "hint": "Light you carry"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 6,
+      "col": 13,
+      "answer": "canoe",
+      "clue": "queokno",
+      "hint": "Boat you paddle"
+    }
+  ]
+}

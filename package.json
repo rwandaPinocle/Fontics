@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc -b",
-    "publish-blog": "cp dist/index.html ~/projects/Blog/static/fontics.html"
+    "publish-blog": "cp dist/index.html ~/projects/Blog/static/fontics.html",
+    "crosswords": "python3 make_crosswords.py && vite build --ssr scripts/respell-crosswords.ts --outDir node_modules/.cache/crosswords --emptyOutDir --logLevel warn && node node_modules/.cache/crosswords/respell-crosswords.js"
   },
   "dependencies": {
     "react": "^19.3.1",

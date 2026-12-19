@@ -1,0 +1,143 @@
+{
+  "id": 32,
+  "title": "Games",
+  "width": 13,
+  "height": 16,
+  "grid": [
+    ".........p...",
+    ".........u...",
+    ".........z...",
+    ".........z...",
+    ".........l..b",
+    "......dice..o",
+    "........h...w",
+    "......h.e.d.l",
+    "..bingo.c.a.i",
+    ".c....poker.n",
+    "marbles.e.tag",
+    ".r....c.r.s..",
+    ".dominoes....",
+    ".s....t......",
+    "......chess..",
+    "......h......"
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "dice",
+      "clue": "deaiss",
+      "hint": "Cubes you roll"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "bingo",
+      "clue": "beingeguoa",
+      "hint": "Game where you call numbers"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "poker",
+      "clue": "pehokerr",
+      "hint": "Card game with bluffing"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "marbles",
+      "clue": "maarbballz",
+      "hint": "Game with small glass balls"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 10,
+      "col": 10,
+      "answer": "tag",
+      "clue": "tahgg",
+      "hint": "Playground game where you're it"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 12,
+      "col": 1,
+      "answer": "dominoes",
+      "clue": "dammannoughes",
+      "hint": "Game with spotted tiles"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 14,
+      "col": 6,
+      "answer": "chess",
+      "clue": "chiehsts",
+      "hint": "Game with kings, queens and knights"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "puzzle",
+      "clue": "peaseail",
+      "hint": "Pieces that fit together"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 4,
+      "col": 12,
+      "answer": "bowling",
+      "clue": "beeaulong",
+      "hint": "Game of knocking down pins"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "checkers",
+      "clue": "cequeherzz",
+      "hint": "Game where you jump your opponent's pieces"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "hopscotch",
+      "clue": "happzcautch",
+      "hint": "Game of hopping on chalk squares"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 7,
+      "col": 10,
+      "answer": "darts",
+      "clue": "deaarttesse",
+      "hint": "Game of throwing at a board"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 9,
+      "col": 1,
+      "answer": "cards",
+      "clue": "choordezz",
+      "hint": "Deck for playing games"
+    }
+  ]
+}

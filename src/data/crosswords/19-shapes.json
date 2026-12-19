@@ -1,0 +1,138 @@
+{
+  "id": 19,
+  "title": "Shapes",
+  "width": 15,
+  "height": 11,
+  "grid": [
+    ".........o.....",
+    "....s....v.r...",
+    "....t.square...",
+    "..s.a....l.cube",
+    "..pyramid..t...",
+    "..h.....i..a...",
+    "..e..hexagon...",
+    "circle..m..g...",
+    "o.e..a..o..l...",
+    "n...triangle...",
+    "e....t..d......"
+  ],
+  "entries": [
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "square",
+      "clue": "psgwehir",
+      "hint": "Four equal sides"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 11,
+      "answer": "cube",
+      "clue": "kecub",
+      "hint": "Box with six square faces"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "pyramid",
+      "clue": "pearemnude",
+      "hint": "Egyptian tomb shape"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "hexagon",
+      "clue": "hecssugont",
+      "hint": "Six-sided shape"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "circle",
+      "clue": "scarrlkle",
+      "hint": "Round shape"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "triangle",
+      "clue": "ptrrianghle",
+      "hint": "Three-sided shape"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "oval",
+      "clue": "oveaulle",
+      "hint": "Egg shape"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "star",
+      "clue": "cettauer",
+      "hint": "Shape with five points"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 11,
+      "answer": "rectangle",
+      "clue": "rectalngalle",
+      "hint": "Shape of a door"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "sphere",
+      "clue": "scphoyer",
+      "hint": "Round ball shape"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "diamond",
+      "clue": "dymbenneed",
+      "hint": "Shape of a baseball infield"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "heart",
+      "clue": "jharedt",
+      "hint": "Shape on a valentine"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 7,
+      "col": 0,
+      "answer": "cone",
+      "clue": "quohnn",
+      "hint": "Shape of an ice cream holder"
+    }
+  ]
+}

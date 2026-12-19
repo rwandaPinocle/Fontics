@@ -1,0 +1,137 @@
+{
+  "id": 25,
+  "title": "School",
+  "width": 14,
+  "height": 10,
+  "grid": [
+    ".library......",
+    "...a.....ruler",
+    ".t.c..h....u..",
+    "desk..o....n..",
+    ".s.p..m.pencil",
+    ".teacher.r.h.e",
+    "...c..w..a...s",
+    "...k..o..s...s",
+    "......recess.o",
+    "..chalk..r...n"
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "library",
+      "clue": "librreereey",
+      "hint": "Room full of books to borrow"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 9,
+      "answer": "ruler",
+      "clue": "reoleor",
+      "hint": "Straight edge marked in inches"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "desk",
+      "clue": "deussck",
+      "hint": "Where a student sits and works"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 8,
+      "answer": "pencil",
+      "clue": "pentsetel",
+      "hint": "Writing tool with an eraser"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "teacher",
+      "clue": "ptietiour",
+      "hint": "Grown-up at the front of the class"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "recess",
+      "clue": "razuz",
+      "hint": "Break to play outside"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "chalk",
+      "clue": "tchalc",
+      "hint": "White stick for the blackboard"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "backpack",
+      "clue": "bahqueppeacche",
+      "hint": "Bag for carrying books"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 11,
+      "answer": "lunch",
+      "clue": "liannech",
+      "hint": "Midday meal in the cafeteria"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "test",
+      "clue": "tehstette",
+      "hint": "Exam"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "homework",
+      "clue": "jombwheark",
+      "hint": "Assignments done at home"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "eraser",
+      "clue": "erreeseer",
+      "hint": "It rubs out mistakes"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 4,
+      "col": 13,
+      "answer": "lesson",
+      "clue": "liiecone",
+      "hint": "What a teacher teaches"
+    }
+  ]
+}

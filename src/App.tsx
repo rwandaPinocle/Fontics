@@ -93,9 +93,9 @@ export default function App() {
       <header className="band">
         <div className="wrap">
           <nav className="top">
-            <Link to={{ page: 'levels' }}>← Quote puzzles</Link>
+            <Link to={{ page: 'levels' }}>← Fontics</Link>
           </nav>
-          <h1>English spelling generator</h1>
+          <h1>Spelling explorer</h1>
           <p>
             Give it the sounds of a word or a whole sentence and it lists the ways English could spell them, ranked by
             a model of how sounds are spelled in context. It learned from about 56,000 common words in the CMU

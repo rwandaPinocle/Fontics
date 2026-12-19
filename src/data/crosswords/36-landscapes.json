@@ -1,0 +1,137 @@
+{
+  "id": 36,
+  "title": "Landscapes",
+  "width": 15,
+  "height": 10,
+  "grid": [
+    ".......beach...",
+    ".island....i...",
+    "...a.......l.d.",
+    "...k.....valley",
+    "forest...o...s.",
+    "..i.w...glacier",
+    "..v.a....c...r.",
+    "..e.mountain.t.",
+    "..r.p....n.....",
+    ".....canyon...."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 7,
+      "answer": "beach",
+      "clue": "buic",
+      "hint": "Sandy shore"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "island",
+      "clue": "eyeletendd",
+      "hint": "Land with water all around"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 9,
+      "answer": "valley",
+      "clue": "veahllee",
+      "hint": "Low land between hills"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "forest",
+      "clue": "foirasste",
+      "hint": "Land covered in trees"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 5,
+      "col": 8,
+      "answer": "glacier",
+      "clue": "ghlieytire",
+      "hint": "River of ice"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "mountain",
+      "clue": "mounetund",
+      "hint": "Very tall landform"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "canyon",
+      "clue": "khagnhand",
+      "hint": "Deep gorge, like the Grand one"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 11,
+      "answer": "hill",
+      "clue": "hpeall",
+      "hint": "Small mountain"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "lake",
+      "clue": "liayec",
+      "hint": "Body of water with land all around"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 13,
+      "answer": "desert",
+      "clue": "desessertte",
+      "hint": "Dry, sandy land"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "volcano",
+      "clue": "vaalcheainoh",
+      "hint": "Mountain that erupts"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "river",
+      "clue": "wrpeaveor",
+      "hint": "Flowing water to the sea"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "swamp",
+      "clue": "sewhismep",
+      "hint": "Wet, muddy land"
+    }
+  ]
+}

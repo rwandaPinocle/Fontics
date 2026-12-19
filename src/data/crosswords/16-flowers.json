@@ -1,0 +1,139 @@
+{
+  "id": 16,
+  "title": "Flowers",
+  "width": 15,
+  "height": 12,
+  "grid": [
+    "......o.l......",
+    "......r.a.r....",
+    "..lilac.violet.",
+    "......h.e.s..u.",
+    "dandelion.e..l.",
+    "a..a..d.d..iris",
+    "i..f.p..e....p.",
+    "sunflower......",
+    "y..o.p.........",
+    "...d.p.........",
+    "..lily.........",
+    "...l..........."
+  ],
+  "entries": [
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "lilac",
+      "clue": "lleillealch",
+      "hint": "Fragrant purple shrub blossom"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 8,
+      "answer": "violet",
+      "clue": "veieellitt",
+      "hint": "Small purple flower"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "dandelion",
+      "clue": "danddleayinn",
+      "hint": "Yellow weed that turns into a puff"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 5,
+      "col": 11,
+      "answer": "iris",
+      "clue": "eierests",
+      "hint": "Flower that shares a name with part of the eye"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "sunflower",
+      "clue": "sunnphlloweire",
+      "hint": "Tall flower that follows the sun"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 10,
+      "col": 2,
+      "answer": "lily",
+      "clue": "lallae",
+      "hint": "Trumpet-shaped flower, often white"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "orchid",
+      "clue": "oarqadd",
+      "hint": "Exotic flower grown indoors"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "lavender",
+      "clue": "leavontdure",
+      "hint": "Purple flower with a calming scent"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 10,
+      "answer": "rose",
+      "clue": "wroase",
+      "hint": "Red flower of romance"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 13,
+      "answer": "tulip",
+      "clue": "toellippe",
+      "hint": "Cup-shaped flower from Holland"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 4,
+      "col": 0,
+      "answer": "daisy",
+      "clue": "deessi",
+      "hint": "White petals around a yellow center"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "daffodil",
+      "clue": "deaughadal",
+      "hint": "Yellow flower of spring"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "poppy",
+      "clue": "pahppeee",
+      "hint": "Red flower of remembrance"
+    }
+  ]
+}

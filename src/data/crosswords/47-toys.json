@@ -1,0 +1,138 @@
+{
+  "id": 47,
+  "title": "Toys",
+  "width": 11,
+  "height": 11,
+  "grid": [
+    "...t.......",
+    "yoyo...s..p",
+    "...puzzle.u",
+    ".......i..p",
+    "..crayon..p",
+    "...a...kite",
+    ".r.teddy..t",
+    ".o.t..o....",
+    ".ball.l....",
+    ".o.e.blocks",
+    ".t........."
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "yoyo",
+      "clue": "johuowe",
+      "hint": "Toy on a string that goes up and down"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "puzzle",
+      "clue": "peaseail",
+      "hint": "Picture in pieces"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "crayon",
+      "clue": "kreighahnd",
+      "hint": "Waxy coloring stick"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "kite",
+      "clue": "keeied",
+      "hint": "Toy you fly in the wind"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "teddy",
+      "clue": "ptiedea",
+      "hint": "___ bear"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ball",
+      "clue": "beaughll",
+      "hint": "Round toy you throw"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "blocks",
+      "clue": "bealloquce",
+      "hint": "Toy cubes for building"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "top",
+      "clue": "tehap",
+      "hint": "Toy that spins"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "slinky",
+      "clue": "pslleinqueie",
+      "hint": "Spring that walks down stairs"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 10,
+      "answer": "puppet",
+      "clue": "popeigtt",
+      "hint": "Toy you work with your hand or strings"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "rattle",
+      "clue": "reahttolle",
+      "hint": "Baby's noisy toy"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "robot",
+      "clue": "reowbuaut",
+      "hint": "Mechanical toy"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "doll",
+      "clue": "dehall",
+      "hint": "Toy person"
+    }
+  ]
+}

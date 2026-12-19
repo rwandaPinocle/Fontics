@@ -1,0 +1,141 @@
+{
+  "id": 43,
+  "title": "Winter",
+  "width": 12,
+  "height": 14,
+  "grid": [
+    "...s.......s",
+    "...h...i.i.k",
+    "...o...cocoa",
+    ".m.v.b.i.e.t",
+    "fireplace..e",
+    ".t.l.i.l....",
+    ".t...z.e....",
+    ".e...z......",
+    "snowman.....",
+    "c....r......",
+    "a.sled......",
+    "r.n.........",
+    "frost.......",
+    "..w........."
+  ],
+  "entries": [
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 7,
+      "answer": "cocoa",
+      "clue": "qeaucalow",
+      "hint": "Hot drink by the fire"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "fireplace",
+      "clue": "faeerpelayce",
+      "hint": "Where to warm up indoors"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "snowman",
+      "clue": "scnnoamahnn",
+      "hint": "Figure with a carrot nose"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 10,
+      "col": 2,
+      "answer": "sled",
+      "clue": "psllude",
+      "hint": "Ride down a snowy hill"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 12,
+      "col": 0,
+      "answer": "frost",
+      "clue": "phrreoughcet",
+      "hint": "Icy coating on the morning grass"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "shovel",
+      "clue": "siavcle",
+      "hint": "Tool for clearing the driveway"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 11,
+      "answer": "skate",
+      "clue": "scqayete",
+      "hint": "Glide on ice"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "icicle",
+      "clue": "icicacle",
+      "hint": "Spike of ice hanging from a roof"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ice",
+      "clue": "eyez",
+      "hint": "Frozen water"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "mitten",
+      "clue": "meateund",
+      "hint": "Glove without fingers"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "blizzard",
+      "clue": "bleissurede",
+      "hint": "Heavy snowstorm"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 8,
+      "col": 0,
+      "answer": "scarf",
+      "clue": "ceqaarph",
+      "hint": "Wrap for a cold neck"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 10,
+      "col": 2,
+      "answer": "snow",
+      "clue": "psneho",
+      "hint": "White stuff that falls"
+    }
+  ]
+}

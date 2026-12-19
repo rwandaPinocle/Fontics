@@ -1,0 +1,129 @@
+{
+  "id": 2,
+  "title": "Fruits",
+  "width": 12,
+  "height": 11,
+  "grid": [
+    "coconut...b.",
+    "..h.....pear",
+    "..e...m.l.n.",
+    ".orange.u.a.",
+    "..r...lemon.",
+    "..y...o...a.",
+    "....mango...",
+    ".....p.r....",
+    ".....peach..",
+    ".....l.p....",
+    ".....e.e...."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "coconut",
+      "clue": "kohckenoutt",
+      "hint": "Hairy brown fruit of a palm"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 8,
+      "answer": "pear",
+      "clue": "pesesre",
+      "hint": "Fruit shaped like a light bulb"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "orange",
+      "clue": "oarindage",
+      "hint": "Citrus fruit you peel in segments"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "lemon",
+      "clue": "leaimnenn",
+      "hint": "Sour yellow citrus"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "mango",
+      "clue": "meacnguo",
+      "hint": "Sweet tropical fruit with a big flat stone"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "peach",
+      "clue": "peych",
+      "hint": "Fuzzy stone fruit"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "cherry",
+      "clue": "cheoaree",
+      "hint": "Small red fruit with a pit, often on a sundae"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 10,
+      "answer": "banana",
+      "clue": "bainneanah",
+      "hint": "Long yellow fruit that monkeys love"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "plum",
+      "clue": "pallomme",
+      "hint": "Purple fruit that dries into a prune"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "melon",
+      "clue": "meseslonne",
+      "hint": "Big round fruit, like a cantaloupe"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "apple",
+      "clue": "acpecl",
+      "hint": "It keeps the doctor away, they say"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "grape",
+      "clue": "guerepp",
+      "hint": "Fruit that grows in bunches and becomes wine"
+    }
+  ]
+}

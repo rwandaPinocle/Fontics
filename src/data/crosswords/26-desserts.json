@@ -1,0 +1,145 @@
+{
+  "id": 26,
+  "title": "Desserts",
+  "width": 10,
+  "height": 18,
+  "grid": [
+    ".......c..",
+    ".......u.c",
+    ".......p.a",
+    ".......c.n",
+    "...custard",
+    "...o.u.k.y",
+    ".brownie..",
+    "...k.d...p",
+    "...i.a.w.i",
+    "cheesecake",
+    "a......f..",
+    "k....p.f..",
+    "e....u.l..",
+    "...fudge..",
+    ".....d....",
+    ".....i....",
+    "...donut..",
+    ".....g...."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "custard",
+      "clue": "qusttterrd",
+      "hint": "Sweet egg cream"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "brownie",
+      "clue": "biraoinie",
+      "hint": "Fudgy chocolate square"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "cheesecake",
+      "clue": "chiesekeche",
+      "hint": "Creamy cake on a crumb crust"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 13,
+      "col": 3,
+      "answer": "fudge",
+      "clue": "faj",
+      "hint": "Soft chocolate candy"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 16,
+      "col": 3,
+      "answer": "donut",
+      "clue": "deoknote",
+      "hint": "Fried ring with a hole"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "cupcake",
+      "clue": "cuppkeekh",
+      "hint": "Small frosted cake"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "candy",
+      "clue": "khalnndde",
+      "hint": "Sweets"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "cookie",
+      "clue": "choolkey",
+      "hint": "Baked treat, sometimes with chocolate chips"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "sundae",
+      "clue": "canndeaye",
+      "hint": "Ice cream with toppings"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "answer": "pie",
+      "clue": "pei",
+      "hint": "Treat with a crust, like apple or pumpkin"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 8,
+      "col": 7,
+      "answer": "waffle",
+      "clue": "ueffoll",
+      "hint": "Grid-patterned batter treat"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 9,
+      "col": 0,
+      "answer": "cake",
+      "clue": "chaiq",
+      "hint": "Birthday treat with candles"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 11,
+      "col": 5,
+      "answer": "pudding",
+      "clue": "pooddyng",
+      "hint": "Creamy dessert in a cup"
+    }
+  ]
+}

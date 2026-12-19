@@ -1,0 +1,138 @@
+{
+  "id": 15,
+  "title": "Trees",
+  "width": 12,
+  "height": 11,
+  "grid": [
+    "palm........",
+    "...a........",
+    "...pine.....",
+    "...l....w...",
+    "..beech.i...",
+    "a.i..h.elm..",
+    "spruce..l..c",
+    "h.c..r..o..e",
+    "..h..redwood",
+    ".....y...a.a",
+    ".........k.r"
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "palm",
+      "clue": "peowm",
+      "hint": "Tree on a tropical beach"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "pine",
+      "clue": "peighnn",
+      "hint": "Evergreen with needles and cones"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "beech",
+      "clue": "buic",
+      "hint": "Smooth gray-barked tree"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "elm",
+      "clue": "aillmm",
+      "hint": "Shady tree of old streets"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "answer": "spruce",
+      "clue": "ceppereues",
+      "hint": "Evergreen often used at Christmas"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "redwood",
+      "clue": "wreodoooed",
+      "hint": "Giant tree of California"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "maple",
+      "clue": "maipeteall",
+      "hint": "Tree whose sap makes syrup"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "willow",
+      "clue": "uylot",
+      "hint": "Tree that weeps"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "birch",
+      "clue": "brche",
+      "hint": "Tree with white bark"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "cherry",
+      "clue": "cheoaree",
+      "hint": "Tree that blossoms pink in spring"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 5,
+      "col": 0,
+      "answer": "ash",
+      "clue": "acsch",
+      "hint": "Tree whose name is also what's left of a fire"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 6,
+      "col": 11,
+      "answer": "cedar",
+      "clue": "pseydeure",
+      "hint": "Fragrant wood for chests"
+    },
+    {
+      "number": 12,
+      "direction": "down",
+      "row": 8,
+      "col": 9,
+      "answer": "oak",
+      "clue": "owke",
+      "hint": "Tree that grows from an acorn"
+    }
+  ]
+}

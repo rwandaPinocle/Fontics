@@ -1,0 +1,144 @@
+{
+  "id": 8,
+  "title": "Clothing",
+  "width": 11,
+  "height": 17,
+  "grid": [
+    ".......t...",
+    "....scarf..",
+    "....w..o...",
+    ".a..e..u...",
+    ".pajamas...",
+    ".r..t..e...",
+    ".o..e..r...",
+    ".n.dress..s",
+    "......o...k",
+    "......c...i",
+    "......k...r",
+    "....j.shirt",
+    "....a..a...",
+    "....coat...",
+    "....k......",
+    "gloves.....",
+    "....t......"
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "scarf",
+      "clue": "ceqaarph",
+      "hint": "Long strip worn around the neck"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "pajamas",
+      "clue": "pejamizz",
+      "hint": "What you wear to bed"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "dress",
+      "clue": "deireace",
+      "hint": "One-piece garment for women and girls"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 11,
+      "col": 6,
+      "answer": "shirt",
+      "clue": "chhertt",
+      "hint": "Top with buttons and a collar"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 13,
+      "col": 4,
+      "answer": "coat",
+      "clue": "quoughte",
+      "hint": "Warm outer layer"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 15,
+      "col": 0,
+      "answer": "gloves",
+      "clue": "gullouvese",
+      "hint": "They keep your hands warm"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "trousers",
+      "clue": "ptraussires",
+      "hint": "Pants, in Britain"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "sweater",
+      "clue": "psuehedre",
+      "hint": "Knitted top for cold days"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "apron",
+      "clue": "apwrahnd",
+      "hint": "Worn while cooking to stay clean"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "socks",
+      "clue": "cowchss",
+      "hint": "You wear them inside your shoes"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 7,
+      "col": 10,
+      "answer": "skirt",
+      "clue": "cecheured",
+      "hint": "Garment that hangs from the waist"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 11,
+      "col": 4,
+      "answer": "jacket",
+      "clue": "gahqat",
+      "hint": "Short coat"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 11,
+      "col": 7,
+      "answer": "hat",
+      "clue": "jahtt",
+      "hint": "It goes on your head"
+    }
+  ]
+}

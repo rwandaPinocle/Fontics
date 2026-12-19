@@ -1,0 +1,140 @@
+{
+  "id": 44,
+  "title": "Halloween",
+  "width": 12,
+  "height": 13,
+  "grid": [
+    "zombie......",
+    "...r...witch",
+    ".ghost....a.",
+    "...o......u.",
+    "...mask.h.l.",
+    ".....p.candy",
+    "...c.i..u.r.",
+    "...o.d..n.o.",
+    "...skeleton.",
+    ".bat.r..e...",
+    "...u....d...",
+    ".pumpkin....",
+    "...e........"
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "zombie",
+      "clue": "zeembuy",
+      "hint": "Walking dead"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 7,
+      "answer": "witch",
+      "clue": "whoutch",
+      "hint": "Woman with a pointed hat"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "ghost",
+      "clue": "gouceed",
+      "hint": "Spooky spirit"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "mask",
+      "clue": "meacssck",
+      "hint": "Disguise for your face"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "candy",
+      "clue": "khalnndde",
+      "hint": "Treats from trick-or-treating"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "skeleton",
+      "clue": "scelactane",
+      "hint": "Bony figure"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "bat",
+      "clue": "bealte",
+      "hint": "Night flyer of caves"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 11,
+      "col": 1,
+      "answer": "pumpkin",
+      "clue": "pumbppkunn",
+      "hint": "Jack-o'-lantern"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "broom",
+      "clue": "brreuime",
+      "hint": "A witch flies on it"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 10,
+      "answer": "cauldron",
+      "clue": "quehaldrunn",
+      "hint": "Witch's pot"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "spider",
+      "clue": "cppuyddur",
+      "hint": "Creature that spins a web"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "haunted",
+      "clue": "jalnnttid",
+      "hint": "Full of ghosts"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "costume",
+      "clue": "kosttuemme",
+      "hint": "Outfit you wear to dress up"
+    }
+  ]
+}

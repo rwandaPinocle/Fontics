@@ -1,0 +1,140 @@
+{
+  "id": 9,
+  "title": "Sports",
+  "width": 21,
+  "height": 13,
+  "grid": [
+    "..................s..",
+    "..................w..",
+    "..................i..",
+    "tennis.s.h.f......m..",
+    ".....o.k.o.o......m..",
+    ".....c.i.c.o...boxing",
+    ".....cricket...a..n..",
+    ".....e.n.e.b...s..g..",
+    ".....rugby.archery...",
+    "...........l...b.....",
+    "........volleyball...",
+    "...............l.....",
+    ".............golf...."
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "tennis",
+      "clue": "pteontoce",
+      "hint": "Racket sport played at Wimbledon"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 5,
+      "col": 15,
+      "answer": "boxing",
+      "clue": "bachzeang",
+      "hint": "Sport fought in a ring with gloves"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "cricket",
+      "clue": "cryquoute",
+      "hint": "Bat-and-ball game with wickets"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "rugby",
+      "clue": "rooghbbe",
+      "hint": "Rough ball game with scrums"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 8,
+      "col": 11,
+      "answer": "archery",
+      "clue": "arrcirrie",
+      "hint": "Shooting arrows at a target"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 10,
+      "col": 8,
+      "answer": "volleyball",
+      "clue": "vaalebuoule",
+      "hint": "Players spike a ball over a high net"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 12,
+      "col": 13,
+      "answer": "golf",
+      "clue": "geliff",
+      "hint": "Sport with clubs and eighteen holes"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 18,
+      "answer": "swimming",
+      "clue": "psuimung",
+      "hint": "Racing through the water"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "soccer",
+      "clue": "sehockre",
+      "hint": "Game played with feet and a round ball"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "skiing",
+      "clue": "skeaeeng",
+      "hint": "Racing down snowy slopes"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "hockey",
+      "clue": "healccy",
+      "hint": "Sport played with sticks and a puck"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 3,
+      "col": 11,
+      "answer": "football",
+      "clue": "fouttebeoull",
+      "hint": "Game with touchdowns"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 5,
+      "col": 15,
+      "answer": "baseball",
+      "clue": "baissbbool",
+      "hint": "Bat-and-ball game with bases"
+    }
+  ]
+}

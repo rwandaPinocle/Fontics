@@ -1,25 +1,25 @@
 import { useEffect } from 'react';
 import App from './App';
-import Game from './game/Game';
+import Crossword from './game/Crossword';
 import Levels from './game/Levels';
-import { LEVELS } from './game/levels';
+import { CROSSWORDS } from './game/crosswords';
 import { useRoute } from './router';
 
 export default function Root() {
-  const route = useRoute(LEVELS.length);
+  const route = useRoute(CROSSWORDS.length);
 
   const title =
     route.page === 'explore'
-      ? 'English spelling generator'
+      ? 'Spelling explorer · Fontics'
       : route.page === 'play'
-        ? `Level ${route.level} · Sound it out`
-        : 'Sound it out';
+        ? `${CROSSWORDS[route.level - 1].title} · Fontics`
+        : 'Fontics';
   useEffect(() => {
     document.title = title;
   }, [title]);
 
   if (route.page === 'explore') return <App />;
-  // a fresh board for every level
-  if (route.page === 'play') return <Game key={route.level} level={route.level} />;
+  // a fresh grid for every puzzle
+  if (route.page === 'play') return <Crossword key={route.level} level={route.level} />;
   return <Levels />;
 }

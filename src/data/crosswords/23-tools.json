@@ -1,0 +1,140 @@
+{
+  "id": 23,
+  "title": "Tools",
+  "width": 17,
+  "height": 13,
+  "grid": [
+    "..............t..",
+    "..............axe",
+    "..............p..",
+    ".....p....shovel.",
+    "chisel.....a...a.",
+    "...a.i.....m...d.",
+    "...wrench..m...d.",
+    ".....r.....e...e.",
+    ".....screwdriver.",
+    ".......a..r......",
+    ".......k..i......",
+    "......level......",
+    "..........l......"
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 1,
+      "col": 14,
+      "answer": "axe",
+      "clue": "acchess",
+      "hint": "It chops wood"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 3,
+      "col": 10,
+      "answer": "shovel",
+      "clue": "siavcle",
+      "hint": "You dig with it"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "chisel",
+      "clue": "chiyscll",
+      "hint": "Sharp tool for carving"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "wrench",
+      "clue": "runetch",
+      "hint": "It turns nuts and bolts"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "screwdriver",
+      "clue": "screwdeirivir",
+      "hint": "It turns screws"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 11,
+      "col": 6,
+      "answer": "level",
+      "clue": "llaiviull",
+      "hint": "Tool with a bubble to check things are flat"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 14,
+      "answer": "tape",
+      "clue": "pteighpp",
+      "hint": "Sticky roll, or a measure"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "pliers",
+      "clue": "plluyheres",
+      "hint": "Two-handled gripping tool"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 11,
+      "answer": "hammer",
+      "clue": "hacmmour",
+      "hint": "It drives nails"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 3,
+      "col": 15,
+      "answer": "ladder",
+      "clue": "liacdeur",
+      "hint": "You climb it to reach high places"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "saw",
+      "clue": "ceaw",
+      "hint": "It cuts wood with teeth"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 8,
+      "col": 7,
+      "answer": "rake",
+      "clue": "wreych",
+      "hint": "It gathers leaves"
+    },
+    {
+      "number": 12,
+      "direction": "down",
+      "row": 8,
+      "col": 10,
+      "answer": "drill",
+      "clue": "derpeale",
+      "hint": "It bores holes"
+    }
+  ]
+}

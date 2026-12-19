@@ -1,0 +1,140 @@
+{
+  "id": 10,
+  "title": "Jobs",
+  "width": 15,
+  "height": 13,
+  "grid": [
+    "........soldier",
+    "...........o...",
+    ".....d.....c...",
+    "plumber.waiter.",
+    "i....n.b...o...",
+    "l....teacher...",
+    "o....i.k.......",
+    "t.l..s.e.......",
+    ".painter.......",
+    "c.w.u..........",
+    "h.y.r..........",
+    "e.e.s..........",
+    "farmer........."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 8,
+      "answer": "soldier",
+      "clue": "sotllegor",
+      "hint": "Member of an army"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "plumber",
+      "clue": "pallommeur",
+      "hint": "Person who fixes pipes"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 8,
+      "answer": "waiter",
+      "clue": "whaytther",
+      "hint": "Person who serves food at tables"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "teacher",
+      "clue": "ptietiour",
+      "hint": "Classroom professional"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "painter",
+      "clue": "paiggptre",
+      "hint": "Person who works with brushes"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 12,
+      "col": 0,
+      "answer": "farmer",
+      "clue": "phalormbar",
+      "hint": "Person who grows crops"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 11,
+      "answer": "doctor",
+      "clue": "deokteo",
+      "hint": "Medical professional"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "dentist",
+      "clue": "denntaisttt",
+      "hint": "Person who checks your teeth"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 0,
+      "answer": "pilot",
+      "clue": "pyeallahdt",
+      "hint": "Person who flies a plane"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "baker",
+      "clue": "beaigqure",
+      "hint": "Person who makes bread"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "lawyer",
+      "clue": "llaughnar",
+      "hint": "Person who argues cases in court"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 8,
+      "col": 4,
+      "answer": "nurse",
+      "clue": "norrce",
+      "hint": "Hospital worker who cares for patients"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 9,
+      "col": 0,
+      "answer": "chef",
+      "clue": "seofe",
+      "hint": "Head cook in a restaurant"
+    }
+  ]
+}

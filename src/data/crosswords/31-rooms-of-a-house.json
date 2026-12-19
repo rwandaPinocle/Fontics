@@ -1,0 +1,140 @@
+{
+  "id": 31,
+  "title": "Rooms of a house",
+  "width": 13,
+  "height": 13,
+  "grid": [
+    "...k.g.c.....",
+    "...i.a.l.....",
+    ".bathroom....",
+    "...c.a.s.....",
+    "...h.g.e.....",
+    "basement.....",
+    ".t.n..u..b...",
+    ".t....r..e...",
+    ".i....study..",
+    ".c.h..e..r...",
+    "..pantry.o...",
+    "...l..y.porch",
+    "cellar...m..."
+  ],
+  "entries": [
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "bathroom",
+      "clue": "bualtharoumm",
+      "hint": "Room with a tub"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "basement",
+      "clue": "becemonet",
+      "hint": "Room below ground"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "study",
+      "clue": "cedoudae",
+      "hint": "Room for reading and work"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 10,
+      "col": 2,
+      "answer": "pantry",
+      "clue": "pahgntearay",
+      "hint": "Room for food storage"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 11,
+      "col": 8,
+      "answer": "porch",
+      "clue": "paughortch",
+      "hint": "Covered area by the front door"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 12,
+      "col": 0,
+      "answer": "cellar",
+      "clue": "psarlleur",
+      "hint": "Underground room for wine"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "kitchen",
+      "clue": "kettene",
+      "hint": "Room for cooking"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "garage",
+      "clue": "grisge",
+      "hint": "Room for the car"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "closet",
+      "clue": "qlasied",
+      "hint": "Small room for clothes"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "attic",
+      "clue": "acptoc",
+      "hint": "Room under the roof"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "nursery",
+      "clue": "knorssree",
+      "hint": "Room for a baby"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "bedroom",
+      "clue": "buehddroomm",
+      "hint": "Room for sleeping"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 9,
+      "col": 3,
+      "answer": "hall",
+      "clue": "joughle",
+      "hint": "Passage between rooms"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": 41,
+  "title": "Baked goods",
+  "width": 11,
+  "height": 13,
+  "grid": [
+    ".c.........",
+    ".r.bagel...",
+    ".a.u...o...",
+    "scone..a.b.",
+    ".k...muffin",
+    ".e.......s.",
+    ".roll....c.",
+    ".....p...u.",
+    "..b..a.t.i.",
+    ".croissant.",
+    "..e..t.r...",
+    "..a.pretzel",
+    "..d..y....."
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "bagel",
+      "clue": "beeiguehal",
+      "hint": "Boiled-then-baked bread ring"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "scone",
+      "clue": "cekkownn",
+      "hint": "British teatime bake"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "muffin",
+      "clue": "meuphunt",
+      "hint": "Cup-shaped breakfast bake"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "roll",
+      "clue": "wreaull",
+      "hint": "Small round of bread"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "croissant",
+      "clue": "cwassannte",
+      "hint": "Flaky crescent pastry"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 11,
+      "col": 4,
+      "answer": "pretzel",
+      "clue": "pretxacall",
+      "hint": "Twisted salty bread"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "cracker",
+      "clue": "qrahcterr",
+      "hint": "Thin crisp wafer"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "bun",
+      "clue": "beanne",
+      "hint": "Sweet roll, or a hairdo"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "loaf",
+      "clue": "lotph",
+      "hint": "Whole unit of bread"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "biscuit",
+      "clue": "busqueoute",
+      "hint": "Fluffy bread served with gravy"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 7,
+      "col": 5,
+      "answer": "pastry",
+      "clue": "paistetarey",
+      "hint": "Flaky dough"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 8,
+      "col": 2,
+      "answer": "bread",
+      "clue": "bewrud",
+      "hint": "Loaf for sandwiches"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 8,
+      "col": 7,
+      "answer": "tart",
+      "clue": "thaertt",
+      "hint": "Open pie"
+    }
+  ]
+}

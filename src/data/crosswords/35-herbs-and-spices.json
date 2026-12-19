@@ -1,0 +1,146 @@
+{
+  "id": 35,
+  "title": "Herbs and spices",
+  "width": 8,
+  "height": 19,
+  "grid": [
+    ".g......",
+    "salt....",
+    ".r.....m",
+    ".l..p..i",
+    "cinnamon",
+    ".c..r..t",
+    "....s.s.",
+    "vanilla.",
+    "..u.e.g.",
+    "..thyme.",
+    "..m.....",
+    "..e...p.",
+    "..ginger",
+    "......p.",
+    "...b..p.",
+    "...a..e.",
+    ".mustard",
+    "...i....",
+    "...l...."
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "salt",
+      "clue": "sarallt",
+      "hint": "It's on the table next to pepper"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "cinnamon",
+      "clue": "ceynimugn",
+      "hint": "Spice on apple pie and toast"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "vanilla",
+      "clue": "viahnnile",
+      "hint": "Flavor from a bean"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "thyme",
+      "clue": "thaimb",
+      "hint": "Herb that sounds like time"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 12,
+      "col": 2,
+      "answer": "ginger",
+      "clue": "giyneggure",
+      "hint": "Spicy root"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 16,
+      "col": 1,
+      "answer": "mustard",
+      "clue": "moztarred",
+      "hint": "Yellow condiment from seeds"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "garlic",
+      "clue": "ghoorllake",
+      "hint": "Clove that keeps vampires away"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "mint",
+      "clue": "meeanet",
+      "hint": "Fresh herb in toothpaste flavor"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "parsley",
+      "clue": "pawrclae",
+      "hint": "Curly herb used as a garnish"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "sage",
+      "clue": "sceyj",
+      "hint": "Herb, or a wise person"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "nutmeg",
+      "clue": "knattmague",
+      "hint": "Spice on eggnog"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 11,
+      "col": 6,
+      "answer": "pepper",
+      "clue": "peeapear",
+      "hint": "It's on the table next to salt"
+    },
+    {
+      "number": 12,
+      "direction": "down",
+      "row": 14,
+      "col": 3,
+      "answer": "basil",
+      "clue": "beasshalle",
+      "hint": "Herb in pesto"
+    }
+  ]
+}

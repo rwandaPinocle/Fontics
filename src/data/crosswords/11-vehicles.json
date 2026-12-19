@@ -1,0 +1,138 @@
+{
+  "id": 11,
+  "title": "Vehicles",
+  "width": 13,
+  "height": 11,
+  "grid": [
+    ".......s.b...",
+    "....tractor..",
+    ".......o.a.t.",
+    "..helicopter.",
+    "t......t...a.",
+    "rocket.e...i.",
+    "u.a..airplane",
+    "c.r..x.......",
+    "k...bicycle..",
+    "....u........",
+    "....subway..."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "tractor",
+      "clue": "ptreaquedor",
+      "hint": "Farm vehicle"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "helicopter",
+      "clue": "hellakeoppedar",
+      "hint": "It flies on spinning rotors"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "rocket",
+      "clue": "reohkett",
+      "hint": "It blasts off into space"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "airplane",
+      "clue": "earplletnne",
+      "hint": "It flies on wings"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "bicycle",
+      "clue": "buyseckale",
+      "hint": "Two-wheeler you pedal"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 10,
+      "col": 4,
+      "answer": "subway",
+      "clue": "psoobbha",
+      "hint": "Underground train"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "scooter",
+      "clue": "cchouttr",
+      "hint": "Small two-wheeler"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "boat",
+      "clue": "buought",
+      "hint": "It floats on water"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 11,
+      "answer": "train",
+      "clue": "trrayenn",
+      "hint": "It runs on rails"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 4,
+      "col": 0,
+      "answer": "truck",
+      "clue": "trroq",
+      "hint": "Vehicle for hauling cargo"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "car",
+      "clue": "chharre",
+      "hint": "Four-wheeled family vehicle"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "taxi",
+      "clue": "teahcceee",
+      "hint": "Car you hire for a ride"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 8,
+      "col": 4,
+      "answer": "bus",
+      "clue": "beusts",
+      "hint": "Big vehicle for many passengers"
+    }
+  ]
+}

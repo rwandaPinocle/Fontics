@@ -1,0 +1,143 @@
+{
+  "id": 17,
+  "title": "Countries",
+  "width": 10,
+  "height": 16,
+  "grid": [
+    "...mexico.",
+    "......t...",
+    "......a...",
+    "e.b.c.l...",
+    "germany...",
+    "y.a.n.....",
+    "p.z.a.j...",
+    "t.india...",
+    "..l.a.peru",
+    "......a...",
+    "...france.",
+    "....u..h..",
+    "....spain.",
+    "....s..n..",
+    "....i..a..",
+    "....a....."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 3,
+      "answer": "mexico",
+      "clue": "marxuchoe",
+      "hint": "Country south of Texas"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "germany",
+      "clue": "giourmeinee",
+      "hint": "Country of Berlin"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "india",
+      "clue": "ynndeoo",
+      "hint": "Country of the Taj Mahal"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "peru",
+      "clue": "peerru",
+      "hint": "Country of Machu Picchu"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 10,
+      "col": 3,
+      "answer": "france",
+      "clue": "phoeracnece",
+      "hint": "Country of the Eiffel Tower"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 12,
+      "col": 4,
+      "answer": "spain",
+      "clue": "sepeeighne",
+      "hint": "Country of flamenco"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "italy",
+      "clue": "yptahlle",
+      "hint": "Boot-shaped country"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 3,
+      "col": 0,
+      "answer": "egypt",
+      "clue": "eagihappte",
+      "hint": "Country of the pyramids"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "brazil",
+      "clue": "berrozele",
+      "hint": "Biggest country in South America"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "canada",
+      "clue": "qanneudo",
+      "hint": "Country of the maple leaf"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "japan",
+      "clue": "giahpahgn",
+      "hint": "Land of the rising sun"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 10,
+      "col": 4,
+      "answer": "russia",
+      "clue": "wrascho",
+      "hint": "Biggest country in the world"
+    },
+    {
+      "number": 12,
+      "direction": "down",
+      "row": 10,
+      "col": 7,
+      "answer": "china",
+      "clue": "cheigo",
+      "hint": "Country of the Great Wall"
+    }
+  ]
+}

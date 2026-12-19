@@ -1,0 +1,135 @@
+{
+  "id": 46,
+  "title": "Farm animals",
+  "width": 18,
+  "height": 8,
+  "grid": [
+    "..goose...........",
+    ".....h.horse......",
+    "chicken..o..duck..",
+    ".....e..cow.o.a...",
+    ".....pig.s..n.lamb",
+    ".......o.t..k.f...",
+    ".......a.e..e.....",
+    ".......turkey....."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "goose",
+      "clue": "gose",
+      "hint": "Honking farm bird"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 7,
+      "answer": "horse",
+      "clue": "whaugharce",
+      "hint": "Animal that neighs"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "chicken",
+      "clue": "chiokagn",
+      "hint": "Bird that clucks"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 12,
+      "answer": "duck",
+      "clue": "deak",
+      "hint": "Bird on the farm pond"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 3,
+      "col": 8,
+      "answer": "cow",
+      "clue": "keow",
+      "hint": "Animal that moos"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "pig",
+      "clue": "peeag",
+      "hint": "Animal that oinks"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 4,
+      "col": 14,
+      "answer": "lamb",
+      "clue": "llahme",
+      "hint": "Young sheep"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "answer": "turkey",
+      "clue": "tearkae",
+      "hint": "Bird for Thanksgiving"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "sheep",
+      "clue": "cheeop",
+      "hint": "Animal that baas"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "rooster",
+      "clue": "wreweststeer",
+      "hint": "Bird that crows at dawn"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 12,
+      "answer": "donkey",
+      "clue": "dehangcee",
+      "hint": "Animal that brays"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 2,
+      "col": 14,
+      "answer": "calf",
+      "clue": "khalfe",
+      "hint": "Young cow"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "goat",
+      "clue": "ghowtt",
+      "hint": "Animal with a beard that eats anything"
+    }
+  ]
+}

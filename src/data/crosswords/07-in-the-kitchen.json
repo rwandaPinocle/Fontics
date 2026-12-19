@@ -1,0 +1,139 @@
+{
+  "id": 7,
+  "title": "In the kitchen",
+  "width": 10,
+  "height": 12,
+  "grid": [
+    "b....spoon",
+    "o.......v.",
+    "w...knife.",
+    "ladle...n.",
+    "....t.f...",
+    "toaster.f.",
+    "....l.i.o.",
+    "..blender.",
+    "......g.k.",
+    "..plate...",
+    "..a.......",
+    "sink......"
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 5,
+      "answer": "spoon",
+      "clue": "seppounn",
+      "hint": "Utensil for soup"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "knife",
+      "clue": "gnhiph",
+      "hint": "Utensil for cutting"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "ladle",
+      "clue": "liayedahl",
+      "hint": "Big spoon for serving soup"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "toaster",
+      "clue": "terowcto",
+      "hint": "Gadget that browns bread"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "blender",
+      "clue": "beleaikndour",
+      "hint": "Gadget that makes smoothies"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "plate",
+      "clue": "pelleighed",
+      "hint": "Flat dish you eat from"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 11,
+      "col": 0,
+      "answer": "sink",
+      "clue": "cepeanck",
+      "hint": "Where you wash the dishes"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "bowl",
+      "clue": "beoele",
+      "hint": "Round dish for cereal"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "oven",
+      "clue": "avainne",
+      "hint": "Hot box for baking"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "kettle",
+      "clue": "qsestyle",
+      "hint": "It whistles when the water boils"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "fridge",
+      "clue": "phirodge",
+      "hint": "Cold box for food"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "fork",
+      "clue": "phoughrrke",
+      "hint": "Utensil with prongs"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 9,
+      "col": 2,
+      "answer": "pan",
+      "clue": "peahne",
+      "hint": "Flat pot for frying"
+    }
+  ]
+}

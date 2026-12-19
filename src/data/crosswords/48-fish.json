@@ -1,0 +1,137 @@
+{
+  "id": 48,
+  "title": "Fish",
+  "width": 15,
+  "height": 10,
+  "grid": [
+    ".c...t...b..g..",
+    "halibut.salmon.",
+    ".r...n...s..l..",
+    ".p..catfish.d..",
+    "....o.....e.f.e",
+    "....d.t.sardine",
+    "......r...r.s.l",
+    "....swordfish..",
+    "......u...n....",
+    "......t...g...."
+  ],
+  "entries": [
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "halibut",
+      "clue": "healebaht",
+      "hint": "Big flat fish"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 1,
+      "col": 8,
+      "answer": "salmon",
+      "clue": "sahmetene",
+      "hint": "Pink fish that swims upstream"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "catfish",
+      "clue": "chahtephysh",
+      "hint": "Fish with whiskers"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 5,
+      "col": 8,
+      "answer": "sardine",
+      "clue": "saaorddint",
+      "hint": "Small fish packed in a tin"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "swordfish",
+      "clue": "scourdphice",
+      "hint": "Fish with a long pointed bill"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "carp",
+      "clue": "qerrepe",
+      "hint": "Big pond fish"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "tuna",
+      "clue": "ptukni",
+      "hint": "Big fish in a can"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "bass",
+      "clue": "bealss",
+      "hint": "Fish that's also a low voice"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 0,
+      "col": 12,
+      "answer": "goldfish",
+      "clue": "goaledughyche",
+      "hint": "Pet fish in a bowl"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "cod",
+      "clue": "chised",
+      "hint": "White fish in fish and chips"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 3,
+      "col": 10,
+      "answer": "herring",
+      "clue": "jeowreng",
+      "hint": "Silvery fish, sometimes red"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 4,
+      "col": 14,
+      "answer": "eel",
+      "clue": "aele",
+      "hint": "Snakelike fish"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "trout",
+      "clue": "terraued",
+      "hint": "Freshwater fish with speckles"
+    }
+  ]
+}

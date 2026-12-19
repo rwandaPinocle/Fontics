@@ -1,0 +1,137 @@
+{
+  "id": 1,
+  "title": "Colors",
+  "width": 14,
+  "height": 10,
+  "grid": [
+    ".s...........p",
+    "violet.......i",
+    ".l.........m.n",
+    ".v.......black",
+    "yellow..b..g..",
+    ".r..r.purple..",
+    "....a...o..n..",
+    "....n.r.white.",
+    "....green..a..",
+    ".blue.d......."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "violet",
+      "clue": "veieellitt",
+      "hint": "Bluish purple, last in the rainbow"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 9,
+      "answer": "black",
+      "clue": "bullache",
+      "hint": "Color of coal"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "yellow",
+      "clue": "juliow",
+      "hint": "Color of a lemon"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "purple",
+      "clue": "porpetell",
+      "hint": "Color of royalty, made from red and blue"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 7,
+      "col": 8,
+      "answer": "white",
+      "clue": "wuytt",
+      "hint": "Color of fresh snow"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "green",
+      "clue": "gereent",
+      "hint": "Color of grass"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "blue",
+      "clue": "bullue",
+      "hint": "Color of a clear sky"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "silver",
+      "clue": "ceoulveure",
+      "hint": "Gray color of a shiny coin"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 13,
+      "answer": "pink",
+      "clue": "peinche",
+      "hint": "Color of flamingos"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 11,
+      "answer": "magenta",
+      "clue": "majaendteah",
+      "hint": "Purplish red ink color"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "orange",
+      "clue": "oarindage",
+      "hint": "Color of a pumpkin"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "brown",
+      "clue": "buaroubn",
+      "hint": "Color of chocolate"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "red",
+      "clue": "reard",
+      "hint": "Color of a stop sign"
+    }
+  ]
+}

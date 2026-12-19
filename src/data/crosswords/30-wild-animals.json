@@ -1,0 +1,141 @@
+{
+  "id": 30,
+  "title": "Wild animals",
+  "width": 11,
+  "height": 14,
+  "grid": [
+    "......d...t",
+    ".....bear.i",
+    "......e...g",
+    "..e.giraffe",
+    "..l.o...o.r",
+    ".zebra..x..",
+    "m.p.i......",
+    "o.h.lion...",
+    "n.a.l......",
+    "kangaroo...",
+    "e.t..h.....",
+    "y....i.....",
+    ".....n.....",
+    "....wolf..."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "bear",
+      "clue": "beorr",
+      "hint": "Big furry animal that hibernates"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "giraffe",
+      "clue": "djuralff",
+      "hint": "Animal with the longest neck"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "zebra",
+      "clue": "zeaebuira",
+      "hint": "Striped horse of Africa"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "lion",
+      "clue": "liighahne",
+      "hint": "King of the jungle"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "kangaroo",
+      "clue": "qanguorroe",
+      "hint": "Hopping animal with a pouch"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 13,
+      "col": 4,
+      "answer": "wolf",
+      "clue": "whooleugh",
+      "hint": "Animal that howls at the moon"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "deer",
+      "clue": "deor",
+      "hint": "Animal with antlers"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 10,
+      "answer": "tiger",
+      "clue": "ptaegerr",
+      "hint": "Big striped cat"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "elephant",
+      "clue": "ehllaftendt",
+      "hint": "Animal with a trunk"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "gorilla",
+      "clue": "ghiroulu",
+      "hint": "Biggest ape"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "fox",
+      "clue": "feahcse",
+      "hint": "Clever animal with a bushy tail"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 6,
+      "col": 0,
+      "answer": "monkey",
+      "clue": "meoncce",
+      "hint": "Animal that swings from trees"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 9,
+      "col": 5,
+      "answer": "rhino",
+      "clue": "reayneoe",
+      "hint": "Animal with a horn on its nose"
+    }
+  ]
+}

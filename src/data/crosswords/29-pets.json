@@ -1,0 +1,135 @@
+{
+  "id": 29,
+  "title": "Pets",
+  "width": 15,
+  "height": 8,
+  "grid": [
+    "....m..puppy..g",
+    "...dog.a....s.o",
+    "..r.u..r..k.n.l",
+    ".hamster.lizard",
+    "..b.e..o..t.k.f",
+    "..b....turtle.i",
+    "..i.......e...s",
+    "cat.....pony..h"
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 7,
+      "answer": "puppy",
+      "clue": "peoopee",
+      "hint": "Young dog"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "dog",
+      "clue": "darg",
+      "hint": "Man's best friend"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "hamster",
+      "clue": "jammsttteur",
+      "hint": "Small pet that runs on a wheel"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 3,
+      "col": 9,
+      "answer": "lizard",
+      "clue": "leassarred",
+      "hint": "Scaly pet that likes a heat lamp"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "turtle",
+      "clue": "ptirrtaill",
+      "hint": "Slow pet with a shell"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "cat",
+      "clue": "chacte",
+      "hint": "Pet that purrs"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 7,
+      "col": 8,
+      "answer": "pony",
+      "clue": "phonneay",
+      "hint": "Small horse"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "mouse",
+      "clue": "mhouss",
+      "hint": "Tiny pet with a long tail"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "parrot",
+      "clue": "peurrutt",
+      "hint": "Pet bird that talks"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 14,
+      "answer": "goldfish",
+      "clue": "goaledughyche",
+      "hint": "Orange pet in a bowl"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 12,
+      "answer": "snake",
+      "clue": "psgerc",
+      "hint": "Pet with no legs"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "rabbit",
+      "clue": "wralboutt",
+      "hint": "Pet with long ears"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 2,
+      "col": 10,
+      "answer": "kitten",
+      "clue": "qateacnn",
+      "hint": "Young cat"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": 38,
+  "title": "At the beach",
+  "width": 12,
+  "height": 12,
+  "grid": [
+    "..surf......",
+    "..a.........",
+    "..n.....p.w.",
+    "tide....i.a.",
+    "o.......e.v.",
+    "w..sunscreen",
+    "e..h..e.....",
+    "lifeguard...",
+    "...l..g.....",
+    "pail.bucket.",
+    "......l.....",
+    ".umbrella..."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "surf",
+      "clue": "seyrf",
+      "hint": "Ride the waves"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "tide",
+      "clue": "teyede",
+      "hint": "It comes in and goes out"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "sunscreen",
+      "clue": "censckoryne",
+      "hint": "Lotion against burns"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "lifeguard",
+      "clue": "llyfghord",
+      "hint": "Person who watches the swimmers"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "pail",
+      "clue": "peaighl",
+      "hint": "Bucket for carrying sand"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "bucket",
+      "clue": "bouchcte",
+      "hint": "Pail for a sandcastle"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 11,
+      "col": 1,
+      "answer": "umbrella",
+      "clue": "ammborsesle",
+      "hint": "It gives shade"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "sand",
+      "clue": "calkned",
+      "hint": "Grains on the shore"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "pier",
+      "clue": "pair",
+      "hint": "Walkway out over the water"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 10,
+      "answer": "wave",
+      "clue": "wayeve",
+      "hint": "Water rolling in"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 0,
+      "answer": "towel",
+      "clue": "ptauaille",
+      "hint": "You dry off with it"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "shell",
+      "clue": "shesesll",
+      "hint": "Find it on the shore and hear the sea"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "seagull",
+      "clue": "ceayggal",
+      "hint": "Noisy bird by the sea"
+    }
+  ]
+}

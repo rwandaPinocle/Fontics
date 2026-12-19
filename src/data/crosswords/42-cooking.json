@@ -1,0 +1,138 @@
+{
+  "id": 42,
+  "title": "Cooking",
+  "width": 12,
+  "height": 11,
+  "grid": [
+    "whisk.......",
+    "...l........",
+    "...i........",
+    "...chop...g.",
+    "bake..e...r.",
+    "....r.e.stir",
+    "...boil.i.l.",
+    "....a...melt",
+    "....steam...",
+    "....t...e...",
+    ".......fry.."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "whisk",
+      "clue": "whpeacke",
+      "hint": "Beat eggs quickly"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "chop",
+      "clue": "cispe",
+      "hint": "Cut into pieces"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "bake",
+      "clue": "baighch",
+      "hint": "Cook in the oven"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 5,
+      "col": 8,
+      "answer": "stir",
+      "clue": "seteure",
+      "hint": "Mix with a spoon"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "boil",
+      "clue": "beule",
+      "hint": "Heat until bubbling"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 7,
+      "col": 8,
+      "answer": "melt",
+      "clue": "meailtt",
+      "hint": "Turn butter to liquid"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "steam",
+      "clue": "ceptaem",
+      "hint": "Cook with vapor"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 10,
+      "col": 7,
+      "answer": "fry",
+      "clue": "phowrye",
+      "hint": "Cook in hot oil"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "slice",
+      "clue": "cliighss",
+      "hint": "Cut into thin pieces"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "peel",
+      "clue": "peyll",
+      "hint": "Take the skin off"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 10,
+      "answer": "grill",
+      "clue": "guwreall",
+      "hint": "Cook over flames"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "roast",
+      "clue": "rotztte",
+      "hint": "Cook a chicken in the oven"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "simmer",
+      "clue": "ceembure",
+      "hint": "Cook just below a boil"
+    }
+  ]
+}

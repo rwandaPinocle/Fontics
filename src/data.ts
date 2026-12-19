@@ -60,9 +60,14 @@ export async function loadData(prog: Progress): Promise<Data> {
     embedded(EMBED_IDS.model) ?? fetchText(`${base}model.json`, 'model', prog),
     embedded(EMBED_IDS.dict) ?? fetchText(`${base}dict.tsv`, 'dictionary', prog),
   ]);
-  const engine = buildEngine(JSON.parse(m) as Model);
+  return parseData(m, d);
+}
+
+/** Build the engine and dictionary from the text of model.json and dict.tsv. */
+export function parseData(modelJson: string, dictTsv: string): Data {
+  const engine = buildEngine(JSON.parse(modelJson) as Model);
   const dict = new Map<string, DictEntry>(), rev = new Map<string, string[]>();
-  for (const line of d.split('\n')) {
+  for (const line of dictTsv.split('\n')) {
     const [w, z, ps] = line.split('\t');
     if (!ps) continue;
     const prons = ps.split('|');

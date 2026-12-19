@@ -1,0 +1,135 @@
+{
+  "id": 18,
+  "title": "Space",
+  "width": 16,
+  "height": 8,
+  "grid": [
+    "..........galaxy",
+    "...c..v......s..",
+    "...o..e..jupiter",
+    "...moon....l.e..",
+    ".m.e..u.s..a.r..",
+    "earth.saturn.o..",
+    ".r......a..e.i..",
+    ".sun...orbit.d.."
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 10,
+      "answer": "galaxy",
+      "clue": "ghalachstey",
+      "hint": "Billions of stars together"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 9,
+      "answer": "jupiter",
+      "clue": "djupputeer",
+      "hint": "Biggest planet"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "moon",
+      "clue": "muinn",
+      "hint": "It orbits the earth"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "earth",
+      "clue": "arrthe",
+      "hint": "Our home planet"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "saturn",
+      "clue": "psaltteornn",
+      "hint": "Planet with famous rings"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "sun",
+      "clue": "scounne",
+      "hint": "Our nearest star"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "answer": "orbit",
+      "clue": "oarbuteed",
+      "hint": "Path around a planet"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 13,
+      "answer": "asteroid",
+      "clue": "asttroide",
+      "hint": "Rocky body in a belt between Mars and Jupiter"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "comet",
+      "clue": "khemyte",
+      "hint": "Icy visitor with a tail"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "venus",
+      "clue": "vaenneusse",
+      "hint": "Hottest planet"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 11,
+      "answer": "planet",
+      "clue": "pelanehatt",
+      "hint": "World that circles a star"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "mars",
+      "clue": "mhawrz",
+      "hint": "The red planet"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "star",
+      "clue": "cettauer",
+      "hint": "Twinkling light in the night sky"
+    }
+  ]
+}

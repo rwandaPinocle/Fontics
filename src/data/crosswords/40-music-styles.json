@@ -1,0 +1,144 @@
+{
+  "id": 40,
+  "title": "Music styles",
+  "width": 8,
+  "height": 17,
+  "grid": [
+    "....d...",
+    "....i.p.",
+    "....soul",
+    "....c.n.",
+    "...folk.",
+    ".g.u....",
+    "country.",
+    ".s.k.o..",
+    ".p...c..",
+    ".e.r.k..",
+    "blues...",
+    "...g....",
+    "...g....",
+    ".p.a.j..",
+    ".opera..",
+    ".p...z..",
+    ".....z.."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "soul",
+      "clue": "saulle",
+      "hint": "Music of Motown"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "folk",
+      "clue": "phoalk",
+      "hint": "Traditional music, often acoustic"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "answer": "country",
+      "clue": "kunnteirie",
+      "hint": "Music of Nashville"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "blues",
+      "clue": "bliouz",
+      "hint": "Sad music from the Mississippi Delta"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 14,
+      "col": 1,
+      "answer": "opera",
+      "clue": "aapereah",
+      "hint": "Drama sung on stage"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "disco",
+      "clue": "dazkhowe",
+      "hint": "Dance music with a mirror ball"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "punk",
+      "clue": "peoonck",
+      "hint": "Loud, fast, rebellious rock"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "funk",
+      "clue": "phunglk",
+      "hint": "Groovy music with a strong bass line"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "gospel",
+      "clue": "guhocepell",
+      "hint": "Church music"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "rock",
+      "clue": "reohc",
+      "hint": "Music with electric guitars"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 9,
+      "col": 3,
+      "answer": "reggae",
+      "clue": "wragueae",
+      "hint": "Music from Jamaica"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 13,
+      "col": 1,
+      "answer": "pop",
+      "clue": "peisp",
+      "hint": "Music in the charts"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 13,
+      "col": 5,
+      "answer": "jazz",
+      "clue": "jalz",
+      "hint": "Music with improvised solos"
+    }
+  ]
+}

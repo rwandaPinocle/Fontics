@@ -1,0 +1,141 @@
+{
+  "id": 20,
+  "title": "Numbers",
+  "width": 7,
+  "height": 14,
+  "grid": [
+    "...two.",
+    ".t.e...",
+    "twenty.",
+    ".e.....",
+    "eleven.",
+    ".v.....",
+    ".eight.",
+    ".....h.",
+    "..four.",
+    "...n.e.",
+    "..seven",
+    "..i...i",
+    "..x...n",
+    "...five"
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 3,
+      "answer": "two",
+      "clue": "ptou",
+      "hint": "Number of a pair"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "twenty",
+      "clue": "tweuntey",
+      "hint": "Score"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "eleven",
+      "clue": "illaevainn",
+      "hint": "Players on a soccer team"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "eight",
+      "clue": "eighte",
+      "hint": "Legs on a spider"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "four",
+      "clue": "faugher",
+      "hint": "Number of legs on a dog"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 10,
+      "col": 2,
+      "answer": "seven",
+      "clue": "seaiveinne",
+      "hint": "Days in a week"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 13,
+      "col": 3,
+      "answer": "five",
+      "clue": "phoiave",
+      "hint": "Fingers on one hand"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "ten",
+      "clue": "pteonne",
+      "hint": "Fingers in all"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "twelve",
+      "clue": "tweehllev",
+      "hint": "A dozen"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "three",
+      "clue": "threee",
+      "hint": "Number of wheels on a tricycle"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 8,
+      "col": 3,
+      "answer": "one",
+      "clue": "wounn",
+      "hint": "First counting number"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 10,
+      "col": 2,
+      "answer": "six",
+      "clue": "ceoucce",
+      "hint": "Half a dozen"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 10,
+      "col": 6,
+      "answer": "nine",
+      "clue": "knhinn",
+      "hint": "Number of innings in baseball"
+    }
+  ]
+}

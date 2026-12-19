@@ -1,0 +1,140 @@
+{
+  "id": 33,
+  "title": "Dances",
+  "width": 13,
+  "height": 13,
+  "grid": [
+    ".h...........",
+    ".u...........",
+    ".l...........",
+    "samba...d....",
+    "...a.m.jig...",
+    "...l.a..s....",
+    "..flamenco...",
+    "...e.b..o....",
+    "foxtrot..s...",
+    "......a.waltz",
+    "...swing.l...",
+    "......g..s...",
+    ".....polka..."
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "samba",
+      "clue": "ceowmbbu",
+      "hint": "Dance of the Rio carnival"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "answer": "jig",
+      "clue": "djegh",
+      "hint": "Lively Irish dance"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "flamenco",
+      "clue": "flumnainchoe",
+      "hint": "Spanish dance with clapping"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "foxtrot",
+      "clue": "fachsterawtt",
+      "hint": "Smooth ballroom dance named for an animal"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 9,
+      "col": 8,
+      "answer": "waltz",
+      "clue": "uaulettce",
+      "hint": "Ballroom dance in three-four time"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 10,
+      "col": 3,
+      "answer": "swing",
+      "clue": "pswpeang",
+      "hint": "Big-band dance style"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 12,
+      "col": 5,
+      "answer": "polka",
+      "clue": "paulcalah",
+      "hint": "Bouncy dance to accordion music"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "hula",
+      "clue": "jewleu",
+      "hint": "Hawaiian dance with swaying hips"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "ballet",
+      "clue": "bacllaye",
+      "hint": "Dance on tiptoe"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "disco",
+      "clue": "dazkhowe",
+      "hint": "Dance style of the seventies"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "mambo",
+      "clue": "meowmnbowe",
+      "hint": "Cuban dance with a big-band beat"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 8,
+      "col": 6,
+      "answer": "tango",
+      "clue": "tahngueau",
+      "hint": "Passionate dance from Argentina"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 8,
+      "col": 9,
+      "answer": "salsa",
+      "clue": "scooallca",
+      "hint": "Latin dance, or a spicy dip"
+    }
+  ]
+}

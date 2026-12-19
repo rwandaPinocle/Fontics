@@ -1,0 +1,140 @@
+{
+  "id": 5,
+  "title": "Weather",
+  "width": 18,
+  "height": 13,
+  "grid": [
+    "...........t...f..",
+    "...........h.storm",
+    "......c....u.u.g..",
+    "...s..lightning...",
+    "tornado..a.d.s....",
+    "...o..u..i.e.h....",
+    "...wind..l.rain...",
+    "........b....n....",
+    ".......drizzle....",
+    "........e.........",
+    "........e.........",
+    "........z.........",
+    "........e........."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 13,
+      "answer": "storm",
+      "clue": "septorremn",
+      "hint": "Rough weather with rain and wind"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "lightning",
+      "clue": "lyteinong",
+      "hint": "Flash in a storm"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "tornado",
+      "clue": "torrenaydrow",
+      "hint": "Spinning funnel of wind"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "wind",
+      "clue": "uinded",
+      "hint": "Moving air"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 6,
+      "col": 11,
+      "answer": "rain",
+      "clue": "wrayene",
+      "hint": "Water falling from clouds"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "answer": "drizzle",
+      "clue": "derriseole",
+      "hint": "Light, fine rain"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 11,
+      "answer": "thunder",
+      "clue": "thondedor",
+      "hint": "Loud boom after lightning"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 15,
+      "answer": "fog",
+      "clue": "phoegue",
+      "hint": "Low cloud that makes it hard to see"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 13,
+      "answer": "sunshine",
+      "clue": "sunneschhinne",
+      "hint": "Bright light from a clear sky"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "cloud",
+      "clue": "qulleaod",
+      "hint": "White puff in the sky"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "snow",
+      "clue": "psneho",
+      "hint": "White flakes in winter"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "hail",
+      "clue": "jaighlle",
+      "hint": "Balls of ice falling from the sky"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 7,
+      "col": 8,
+      "answer": "breeze",
+      "clue": "bereiees",
+      "hint": "Gentle wind"
+    }
+  ]
+}

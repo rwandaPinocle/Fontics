@@ -1,0 +1,136 @@
+{
+  "id": 4,
+  "title": "Body parts",
+  "width": 14,
+  "height": 9,
+  "grid": [
+    "wrist.........",
+    "...t..........",
+    "..mouth.f.head",
+    "...m....i..y..",
+    ".heart.ankle..",
+    "...c.h..g..b.k",
+    "..shoulder.r.n",
+    ".....m..r.nose",
+    "...elbow...w.e"
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "wrist",
+      "clue": "wrosete",
+      "hint": "Joint between hand and arm"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "mouth",
+      "clue": "moubth",
+      "hint": "You eat and speak with it"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 10,
+      "answer": "head",
+      "clue": "wede",
+      "hint": "It sits on top of your neck"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "heart",
+      "clue": "jharedt",
+      "hint": "Organ that pumps blood"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "answer": "ankle",
+      "clue": "ahnchacll",
+      "hint": "Joint between leg and foot"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "shoulder",
+      "clue": "sheohlidire",
+      "hint": "Joint where your arm meets your body"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 7,
+      "col": 10,
+      "answer": "nose",
+      "clue": "gnhose",
+      "hint": "You smell with it"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "elbow",
+      "clue": "ehllbueau",
+      "hint": "Joint in the middle of your arm"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "stomach",
+      "clue": "setummteck",
+      "hint": "Where your food goes after you swallow"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "finger",
+      "clue": "fanghurr",
+      "hint": "One of five on each hand"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 11,
+      "answer": "eyebrow",
+      "clue": "isbewrao",
+      "hint": "Line of hair above the eye"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "thumb",
+      "clue": "thomb",
+      "hint": "Short, thick digit on your hand"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 5,
+      "col": 13,
+      "answer": "knee",
+      "clue": "gney",
+      "hint": "Joint in the middle of your leg"
+    }
+  ]
+}

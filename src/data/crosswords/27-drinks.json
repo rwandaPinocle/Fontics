@@ -1,0 +1,139 @@
+{
+  "id": 27,
+  "title": "Drinks",
+  "width": 16,
+  "height": 12,
+  "grid": [
+    ".............j..",
+    "p............u..",
+    "u...s.......milk",
+    "n...h........c..",
+    "cocoa....coffee.",
+    "h...k.s..i......",
+    "...lemonade.....",
+    "......d..e......",
+    ".....water......",
+    ".....i.e........",
+    ".....n.a........",
+    "...beer........."
+  ],
+  "entries": [
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 12,
+      "answer": "milk",
+      "clue": "mullech",
+      "hint": "White drink from a cow"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "cocoa",
+      "clue": "qeaucalow",
+      "hint": "Hot chocolate drink"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 9,
+      "answer": "coffee",
+      "clue": "kehofay",
+      "hint": "Morning brew from beans"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "lemonade",
+      "clue": "laimunaeed",
+      "hint": "Sour, sweet summer drink"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "water",
+      "clue": "wealteure",
+      "hint": "Clear drink from the tap"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 11,
+      "col": 3,
+      "answer": "beer",
+      "clue": "bpeare",
+      "hint": "Drink brewed from hops"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 13,
+      "answer": "juice",
+      "clue": "geooce",
+      "hint": "Drink squeezed from fruit"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "answer": "punch",
+      "clue": "peuintch",
+      "hint": "Party drink in a big bowl"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "shake",
+      "clue": "sheeilk",
+      "hint": "Thick blended milk drink"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "cider",
+      "clue": "seuyedor",
+      "hint": "Drink made from apples"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "soda",
+      "clue": "seoteda",
+      "hint": "Fizzy sweet drink"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 8,
+      "col": 5,
+      "answer": "wine",
+      "clue": "weuynne",
+      "hint": "Drink made from grapes"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 8,
+      "col": 7,
+      "answer": "tea",
+      "clue": "tei",
+      "hint": "Brew from leaves"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": 50,
+  "title": "Kings and castles",
+  "width": 9,
+  "height": 16,
+  "grid": [
+    ".....k...",
+    "...d.i...",
+    ".throne..",
+    "...a.g...",
+    "...g.....",
+    ".p.o.j...",
+    "princess.",
+    ".i...s...",
+    "knight.t.",
+    ".c...e.o.",
+    ".e..crown",
+    "....a..e.",
+    "....sword",
+    ".moat....",
+    "....l....",
+    ".queen..."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "throne",
+      "clue": "therownne",
+      "hint": "Royal seat"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "answer": "princess",
+      "clue": "prenstsesz",
+      "hint": "King's daughter"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "knight",
+      "clue": "gniged",
+      "hint": "Armored warrior on horseback"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 10,
+      "col": 4,
+      "answer": "crown",
+      "clue": "creoughnt",
+      "hint": "Royal headwear"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 12,
+      "col": 4,
+      "answer": "sword",
+      "clue": "scooard",
+      "hint": "Knight's weapon"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 13,
+      "col": 1,
+      "answer": "moat",
+      "clue": "mehot",
+      "hint": "Water around a castle"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 15,
+      "col": 1,
+      "answer": "queen",
+      "clue": "quoinn",
+      "hint": "King's wife"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "king",
+      "clue": "keang",
+      "hint": "Ruler with a crown"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "dragon",
+      "clue": "drrahgueene",
+      "hint": "Beast a knight might slay"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "prince",
+      "clue": "pereennese",
+      "hint": "King's son"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "jester",
+      "clue": "giassptr",
+      "hint": "Court joker"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 8,
+      "col": 7,
+      "answer": "tower",
+      "clue": "ptaoire",
+      "hint": "Tall part of a castle"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 10,
+      "col": 4,
+      "answer": "castle",
+      "clue": "quahsteell",
+      "hint": "Fortress with towers"
+    }
+  ]
+}

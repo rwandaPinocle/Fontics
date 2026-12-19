@@ -1,0 +1,137 @@
+{
+  "id": 34,
+  "title": "Gemstones",
+  "width": 18,
+  "height": 10,
+  "grid": [
+    ".....g............",
+    "..a.sapphire.....j",
+    "..m..r.e...m.....a",
+    "ruby.n.a...e.....d",
+    "..e..e.r.turquoise",
+    ".crystal.o.a......",
+    "........opal....o.",
+    ".........a.diamond",
+    ".........z......y.",
+    "................x."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "sapphire",
+      "clue": "seahughuyor",
+      "hint": "Blue gem"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "ruby",
+      "clue": "rewbuey",
+      "hint": "Red gem"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 9,
+      "answer": "turquoise",
+      "clue": "tyrquwoiz",
+      "hint": "Blue-green stone"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "crystal",
+      "clue": "crisstyall",
+      "hint": "Clear sparkling stone"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 6,
+      "col": 8,
+      "answer": "opal",
+      "clue": "oapecl",
+      "hint": "Milky gem with flashes of color"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 7,
+      "col": 11,
+      "answer": "diamond",
+      "clue": "dymbenneed",
+      "hint": "Hardest gem"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "garnet",
+      "clue": "gorenutte",
+      "hint": "Deep red gem"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "amber",
+      "clue": "acmmbbure",
+      "hint": "Fossil resin, sometimes with bugs inside"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "pearl",
+      "clue": "pol",
+      "hint": "Gem made by an oyster"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 11,
+      "answer": "emerald",
+      "clue": "ehmeareled",
+      "hint": "Green gem"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 1,
+      "col": 17,
+      "answer": "jade",
+      "clue": "djeied",
+      "hint": "Green stone prized in China"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "topaz",
+      "clue": "teauppealze",
+      "hint": "Yellow gem"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 6,
+      "col": 16,
+      "answer": "onyx",
+      "clue": "aandiccce",
+      "hint": "Black stone"
+    }
+  ]
+}

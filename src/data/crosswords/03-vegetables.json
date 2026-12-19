@@ -1,0 +1,140 @@
+{
+  "id": 3,
+  "title": "Vegetables",
+  "width": 12,
+  "height": 13,
+  "grid": [
+    "....g.pepper",
+    "....a.o.u...",
+    ".carrot.m...",
+    ".a..l.a.p...",
+    ".b..i.t.k...",
+    ".broccoli..s",
+    ".a......n..p",
+    ".g..t.c....i",
+    "lettuce....n",
+    "....r.l....a",
+    "onion.e....c",
+    "....i.radish",
+    "....p.y....."
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 6,
+      "answer": "pepper",
+      "clue": "peeapear",
+      "hint": "Bell-shaped vegetable in red or green"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "carrot",
+      "clue": "queaorait",
+      "hint": "Orange root that rabbits love"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "broccoli",
+      "clue": "brecolay",
+      "hint": "Looks like little green trees"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "lettuce",
+      "clue": "lietehass",
+      "hint": "Leafy base of a salad"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "onion",
+      "clue": "uguinn",
+      "hint": "It makes you cry when you chop it"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 11,
+      "col": 6,
+      "answer": "radish",
+      "clue": "racdoush",
+      "hint": "Small red root with a peppery bite"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "garlic",
+      "clue": "ghoorllake",
+      "hint": "Pungent bulb in cloves"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "potato",
+      "clue": "peteaiteoh",
+      "hint": "Root you mash, bake or fry"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "pumpkin",
+      "clue": "pumbppkunn",
+      "hint": "Big orange squash carved at Halloween"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "cabbage",
+      "clue": "queacbbodge",
+      "hint": "Leafy head used for coleslaw"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 5,
+      "col": 11,
+      "answer": "spinach",
+      "clue": "ceppeynoch",
+      "hint": "Leafy green that made Popeye strong"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "answer": "turnip",
+      "clue": "pturntipp",
+      "hint": "Pale purple-topped root"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "celery",
+      "clue": "seealeeri",
+      "hint": "Crunchy green stalks"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": 21,
+  "title": "Family",
+  "width": 15,
+  "height": 10,
+  "grid": [
+    ".s.............",
+    ".o..niece......",
+    "uncle..........",
+    "....p.g.....s.a",
+    "brother...m.i.u",
+    "....e.a..cousin",
+    "...twin...t.t.t",
+    "......daughter.",
+    "......m...e.r..",
+    ".....father...."
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "niece",
+      "clue": "gniz",
+      "hint": "Daughter of your sibling"
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "uncle",
+      "clue": "angcaul",
+      "hint": "Your parent's brother"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "brother",
+      "clue": "barooathar",
+      "hint": "Male sibling"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 5,
+      "col": 9,
+      "answer": "cousin",
+      "clue": "caesahnd",
+      "hint": "Child of your aunt or uncle"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "twin",
+      "clue": "toogn",
+      "hint": "Sibling born at the same time"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "daughter",
+      "clue": "dalptr",
+      "hint": "Female child"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "father",
+      "clue": "phoawthire",
+      "hint": "Dad"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "son",
+      "clue": "scounne",
+      "hint": "Male child"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "nephew",
+      "clue": "kneaffecu",
+      "hint": "Son of your sibling"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "grandma",
+      "clue": "guwranndmmah",
+      "hint": "Your parent's mother"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 12,
+      "answer": "sister",
+      "clue": "speactteer",
+      "hint": "Female sibling"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 3,
+      "col": 14,
+      "answer": "aunt",
+      "clue": "ahint",
+      "hint": "Your parent's sister"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 4,
+      "col": 10,
+      "answer": "mother",
+      "clue": "meathir",
+      "hint": "Mom"
+    }
+  ]
+}

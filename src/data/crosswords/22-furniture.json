@@ -1,0 +1,139 @@
+{
+  "id": 22,
+  "title": "Furniture",
+  "width": 16,
+  "height": 12,
+  "grid": [
+    ".............t..",
+    ".............a..",
+    ".............b..",
+    ".............l..",
+    "....b.......desk",
+    "...bed......r.o.",
+    "....n..m..shelf.",
+    "....cabinet.s.a.",
+    "couch..r..o.s...",
+    ".....wardrobe...",
+    ".......o..l.r...",
+    "...chair........"
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 4,
+      "col": 12,
+      "answer": "desk",
+      "clue": "deussck",
+      "hint": "Work table with drawers"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "bed",
+      "clue": "beied",
+      "hint": "You sleep in it"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 6,
+      "col": 10,
+      "answer": "shelf",
+      "clue": "cieolff",
+      "hint": "Board on the wall for books"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "cabinet",
+      "clue": "chabbannaed",
+      "hint": "Cupboard with shelves and doors"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "couch",
+      "clue": "quoughtch",
+      "hint": "Another word for a sofa"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "wardrobe",
+      "clue": "uordrhobb",
+      "hint": "Big cupboard for hanging clothes"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 11,
+      "col": 3,
+      "answer": "chair",
+      "clue": "cehrre",
+      "hint": "You sit on it"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 13,
+      "answer": "table",
+      "clue": "ptaibeoulle",
+      "hint": "You eat at it"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "bench",
+      "clue": "buehnntch",
+      "hint": "Long seat in a park"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 4,
+      "col": 12,
+      "answer": "dresser",
+      "clue": "deoreascre",
+      "hint": "Chest of drawers for clothes"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 4,
+      "col": 14,
+      "answer": "sofa",
+      "clue": "ceowphu",
+      "hint": "Long cushioned seat for the living room"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "mirror",
+      "clue": "marreir",
+      "hint": "You see yourself in it"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 6,
+      "col": 10,
+      "answer": "stool",
+      "clue": "cttoulle",
+      "hint": "Seat with no back"
+    }
+  ]
+}

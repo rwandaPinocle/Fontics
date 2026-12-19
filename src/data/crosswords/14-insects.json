@@ -1,0 +1,139 @@
+{
+  "id": 14,
+  "title": "Insects",
+  "width": 12,
+  "height": 12,
+  "grid": [
+    ".......m..b.",
+    ".......o..e.",
+    "..b..wasp.e.",
+    "..u....q..t.",
+    "moth...u..l.",
+    "..t..cricket",
+    "..e....t...e",
+    ".grasshopper",
+    "..f........m",
+    "..ladybug..i",
+    "fly...e..ant",
+    "....flea...e"
+  ],
+  "entries": [
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "wasp",
+      "clue": "weowsspe",
+      "hint": "Stinging insect with a narrow waist"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "moth",
+      "clue": "marth",
+      "hint": "Night insect drawn to lamps"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "cricket",
+      "clue": "cryquoute",
+      "hint": "Insect that chirps"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "grasshopper",
+      "clue": "geraschoppour",
+      "hint": "Big jumping insect"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ladybug",
+      "clue": "leyddeabbugg",
+      "hint": "Red insect with black spots"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "fly",
+      "clue": "fliye",
+      "hint": "Pest that buzzes around food"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 10,
+      "col": 9,
+      "answer": "ant",
+      "clue": "ahint",
+      "hint": "Tiny worker in a colony"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 11,
+      "col": 4,
+      "answer": "flea",
+      "clue": "phalli",
+      "hint": "Tiny jumper on a dog"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "mosquito",
+      "clue": "masquaetot",
+      "hint": "Biting insect that buzzes at night"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 10,
+      "answer": "beetle",
+      "clue": "buitteigl",
+      "hint": "Insect with a hard shell"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "butterfly",
+      "clue": "butearffleai",
+      "hint": "Colorful insect that was a caterpillar"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 5,
+      "col": 11,
+      "answer": "termite",
+      "clue": "pturmmiat",
+      "hint": "Insect that eats wood"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 9,
+      "col": 6,
+      "answer": "bee",
+      "clue": "beee",
+      "hint": "It makes honey"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": 28,
+  "title": "Breakfast",
+  "width": 9,
+  "height": 16,
+  "grid": [
+    ".j.h.....",
+    "bacon....",
+    ".m.n.....",
+    "...e..b..",
+    "t..yogurt",
+    "o.....t..",
+    "a.m.o.t..",
+    "sausage..",
+    "t.f.t.r..",
+    "..f.m....",
+    "..i.e.c..",
+    "pancake..",
+    "....l.r..",
+    "......egg",
+    "......a..",
+    "..bagel.."
+  ],
+  "entries": [
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "bacon",
+      "clue": "bayeqeigne",
+      "hint": "Crispy strips from a pig"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "yogurt",
+      "clue": "joeghred",
+      "hint": "Creamy cultured milk"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "sausage",
+      "clue": "psawstsedge",
+      "hint": "Breakfast link"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 11,
+      "col": 0,
+      "answer": "pancake",
+      "clue": "pannechaaeq",
+      "hint": "Flat cake with syrup"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 13,
+      "col": 6,
+      "answer": "egg",
+      "clue": "arg",
+      "hint": "Fried, scrambled or boiled"
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 15,
+      "col": 2,
+      "answer": "bagel",
+      "clue": "beeiguehal",
+      "hint": "Ring of bread with cream cheese"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "jam",
+      "clue": "djacm",
+      "hint": "Fruit spread"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "honey",
+      "clue": "heooknee",
+      "hint": "Sweet spread made by bees"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "butter",
+      "clue": "beotteur",
+      "hint": "Spread on toast"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 4,
+      "col": 0,
+      "answer": "toast",
+      "clue": "ptousstt",
+      "hint": "Browned bread"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "muffin",
+      "clue": "meuphunt",
+      "hint": "Cup-shaped baked good"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "oatmeal",
+      "clue": "ohttmeeylle",
+      "hint": "Hot porridge of oats"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 10,
+      "col": 6,
+      "answer": "cereal",
+      "clue": "psereahl",
+      "hint": "Flakes in a bowl of milk"
+    }
+  ]
+}

@@ -1,38 +1,76 @@
-# English spelling generator
+# Fontics
 
-A React + TypeScript app (built with Vite) that lists the ways English could spell a sequence of sounds.
+Fontics is a crossword game where every clue is its answer, respelled. Each clue is the answer spelled the way English *could* spell its sounds but doesn't: *juliow* for yellow, *bullache* for black. Say the clue aloud, hear the word, and fill it in with its normal spelling.
 
-## App
+- 50 themed puzzles, from Colors to Kings and castles. Every answer in a puzzle comes from its theme. Solved puzzles are remembered in the browser.
+- Click a square or a clue to pick a word, then type. Click the same square again to switch between across and down. Arrow keys move and Backspace goes back.
+- **Check** marks every word right or wrong. Checks are unlimited, and words checked right are locked.
+- Every clue has a written hint ("Color of a lemon"). None show at first; **Show hint** reveals the hint for the current clue.
+- Once you solve a puzzle, the page breaks each respelling into its letter–sound pieces and gives a real word that uses each one, e.g. *ough* /uː/ as in *through*.
+
+The respellings come from a statistical model of how English spells sounds, trained on the CMU Pronouncing Dictionary. The repo also includes a tool for exploring that model, the **spelling explorer** at `/explore`. It lists the ways English could spell a word or sentence, from most to least likely.
+
+## Running the game
 
 Requires Node 26 (see `.nvmrc`) and pnpm.
 
 ```
 pnpm install
-pnpm dev         # dev server
-pnpm build       # typecheck, then build everything into one file, dist/index.html
-pnpm preview     # serve dist/
-pnpm lint        # ESLint
-pnpm typecheck   # tsc only
+pnpm dev          # dev server
+pnpm build        # typecheck, then build everything into one file, dist/index.html
+pnpm preview      # serve dist/
+pnpm lint         # ESLint
+pnpm typecheck    # tsc only
+pnpm crosswords   # rebuild the puzzles in src/data/crosswords/ (see below)
 ```
 
-- `src/engine.ts`: the spelling engine (beam search over the trigram model)
-- `src/data.ts`: loads `model.json` and `dict.tsv`, applies the real-word boost
-- `src/ranking.ts`: sentence k-best, least likely, and the middle-five estimate
-- `src/phonemes.ts`: ARPABET/IPA tables and parsing
-- `src/components/`: the UI
-- `src/Root.tsx`, `src/router.ts`: pages at `/` (quote puzzle levels), `/play?level=N` (one level) and `/explore` (the spelling generator)
-- `src/game/`: the quote puzzles. `levels.ts` picks 100 quotes from `src/data/pop-quotes.json`; `puzzle.ts` respells each quote with the median of the "middle five" sentence spellings
+Pages: `/` (the puzzle list), `/play?level=N` (one puzzle) and `/explore` (the spelling explorer).
 
-`model.json` and `dict.tsv` live in `public/`. The dev server serves them and the page fetches them. The build embeds both, together with the JS and CSS, in `dist/index.html` (about 4.7 MB, 1.4 MB gzipped), which works served from anywhere or opened straight from disk. Opened from disk, the pages are at `#/`, `#/explore` and `#/play?level=N`. Only the Google Fonts stylesheet is still loaded from the web, and without it the page falls back to Georgia and the system font.
+The build is one self-contained file, `dist/index.html` (about 4.7 MB, 1.4 MB gzipped). It holds the JS, the CSS and both data files, so it works served from anywhere or opened straight from disk. Opened from disk, the pages are at `#/`, `#/play?level=N` and `#/explore`. Only the Google Fonts stylesheet is still loaded from the web; without it the page falls back to Georgia and the system font. The puzzles themselves don't need the spelling model. It loads only for the explorer and for the breakdown after a win.
 
 ### GitHub Pages
 
 `.github/workflows/pages.yml` builds the site and deploys `dist/` to GitHub Pages on every push to `main`. You can also run it by hand from the Actions tab. It copies `index.html` to `404.html` too, so a reload on `/explore` or `/play?level=N` still loads the app. One-time setup: in the repo's Settings → Pages, set Source to "GitHub Actions". The site is then at `https://<user>.github.io/Fontics/`.
 
-## Training scripts
+## How the puzzles are made
+
+`src/data/crosswords/` holds the 50 puzzles, one JSON file each (`01-colors.json` … `50-kings-and-castles.json`). Each file has `id`, `title`, `width`, `height`, `grid` (one string per row, `.` for an empty square) and `entries`. Each entry has a `number`, a `direction` (`across` or `down`), the `row` and `col` of its first letter (0-based), the `answer`, the `clue` and the `hint`.
+
+`pnpm crosswords` rebuilds them in two steps:
+1. `make_crosswords.py` lays out the grids from the word lists and hints inside it. It stops if a word is missing from `dict.tsv`. For each list it tries 400 seeded layouts and keeps the one that fits the most words, then has the most crossings, then the smallest area, so reruns give the same grids.
+2. `scripts/respell-crosswords.ts` fills in each `clue` with `respellWord` from `src/game/respell.ts`. It is bundled with `vite build --ssr`, then run with Node.
+
+To respell a word, `respellWord`:
+1. looks up the word's first pronunciation in `dict.tsv`;
+2. generates candidate spellings with the spelling model. Only letter–sound pairs seen at least 7 times in training are allowed, which keeps out oddities from loanwords and names;
+3. ranks them and takes the "middle five", a band of spellings that are neither the obvious real spelling nor the least likely nonsense. The clue is the middle one of the five, so it is the same every time.
+
+The after-win breakdown calls `respellWord` again in the browser. Rerun step 2 after retraining the model, so the clues and the breakdown stay in step. A clue that no longer matches the model gets no breakdown.
+
+## Code layout
+
+Game:
+- `src/Root.tsx`, `src/router.ts`, `src/components/Link.tsx`: page routing. Uses the URL path, or the `#` fragment when opened from disk
+- `src/game/Levels.tsx`: the puzzle list
+- `src/game/Crossword.tsx`: one puzzle: the grid, clue lists, Check, hints, and the breakdown shown after a win
+- `src/game/crosswords.ts`: loads the puzzle files and keeps track of solved puzzles (localStorage)
+- `src/game/respell.ts`: a word's respelling and its letter–sound breakdown
+
+Shared spelling model:
+- `src/engine.ts`: the spelling engine (beam search over the trigram model)
+- `src/data.ts`, `src/useData.ts`: load `model.json` and `dict.tsv` (fetched in dev, embedded in the build) and apply the real-word boost
+- `src/ranking.ts`: sentence k-best, least likely, and the middle five
+- `src/phonemes.ts`: ARPABET/IPA tables and parsing
+
+Explorer tool:
+- `src/App.tsx`, `src/components/`: the `/explore` page
+
+`model.json` and `dict.tsv` live in `public/` and are produced by the training scripts below.
+
+## Training the spelling model
 
 The Python scripts build the two data files in `public/`:
-`model.json` (the spelling model) and `dict.tsv` (the pronunciation dictionary used for lookups).
+`model.json` (the spelling model) and `dict.tsv` (the pronunciation dictionary used for lookups). You only need to run them to change the model; the built files are checked in.
 
 ### Setup
 
@@ -66,7 +104,7 @@ The argument to `align.py` is the minimum Zipf frequency for a training word. At
 **train.py** trains a joint trigram model over `grapheme:phoneme` tokens.
 - Smoothing is interpolated absolute discounting (D = 0.75), backing off through bigrams to an add-0.5 unigram.
 - Trigrams seen only once are pruned.
-- It also records how often each token occurs at the start, middle and end of a word, plus a few example words for each position. The page's "positional rules only" switch and its explorer tables use these counts.
+- It also records how often each token occurs at the start, middle and end of a word, plus a few example words for each position. The explorer's "positional rules only" switch and tables, and the game's after-win breakdown, use these counts.
 - `model.json` stores log-probabilities and backoff weights in compact arrays, indexed by token id.
 - It then exports every CMUdict entry that is letters only or a contraction like *don't*, with its Zipf frequency and pronunciations, to `dict.tsv`.
 
@@ -85,4 +123,4 @@ E.generate(['TH','R','UW'], { strict: true, minCount: 3, topN: 10 });
 These parts are done in the app itself (`src/data.ts`, `src/ranking.ts`):
 - combining words into sentences (k-best search over per-word lists)
 - the "favour real words" boost (+1.2 nats per Zipf point for a spelling that is a dictionary word with that pronunciation)
-- the middle-five estimate (20,000 seeded uniform samples)
+- the middle five (every combination when there are at most 200,000, otherwise 20,000 seeded random samples)

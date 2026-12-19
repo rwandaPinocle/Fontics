@@ -1,0 +1,140 @@
+{
+  "id": 12,
+  "title": "Birds",
+  "width": 11,
+  "height": 13,
+  "grid": [
+    ".p....duck.",
+    ".i......r..",
+    ".g..f...o..",
+    ".eagle.owl.",
+    ".o..a..s...",
+    ".n..m..t...",
+    "..s.i..r...",
+    "..penguin..",
+    "..a.g..c.s.",
+    "parrot.hawk",
+    "..r......a.",
+    ".robin...n.",
+    "..w........"
+  ],
+  "entries": [
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 6,
+      "answer": "duck",
+      "clue": "deak",
+      "hint": "Bird that quacks"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "eagle",
+      "clue": "aegghale",
+      "hint": "Bird on the US seal"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "answer": "owl",
+      "clue": "oull",
+      "hint": "Wise bird of the night"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "penguin",
+      "clue": "penguehcnne",
+      "hint": "Bird that can't fly but swims"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "parrot",
+      "clue": "peurrutt",
+      "hint": "Bird that can talk"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 9,
+      "col": 7,
+      "answer": "hawk",
+      "clue": "whoughke",
+      "hint": "Bird of prey with keen eyes"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 11,
+      "col": 1,
+      "answer": "robin",
+      "clue": "reahbbaine",
+      "hint": "Bird with a red breast"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "pigeon",
+      "clue": "pudinn",
+      "hint": "Common city bird"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "crow",
+      "clue": "krroa",
+      "hint": "Black bird with a loud caw"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "flamingo",
+      "clue": "flymmpeangot",
+      "hint": "Pink bird standing on one leg"
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ostrich",
+      "clue": "oughstettriche",
+      "hint": "Biggest bird, which can't fly"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "sparrow",
+      "clue": "cppehwreau",
+      "hint": "Small brown common bird"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 8,
+      "col": 9,
+      "answer": "swan",
+      "clue": "scoaanne",
+      "hint": "Graceful white bird on a lake"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": 13,
+  "title": "Sea creatures",
+  "width": 18,
+  "height": 9,
+  "grid": [
+    "..........s......c",
+    ".s........t.oyster",
+    "whale...d.a.c.e..a",
+    ".a.o.t..o.r.t.a..b",
+    ".r.b.u..l.f.o.l...",
+    ".k.shrimp.i.p.....",
+    "...t.t..h.squid...",
+    "..jellyfish.s.....",
+    "...r.e..n........."
+  ],
+  "entries": [
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 12,
+      "answer": "oyster",
+      "clue": "eussedir",
+      "hint": "Shellfish that can make a pearl"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "whale",
+      "clue": "wherle",
+      "hint": "Biggest sea mammal"
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "shrimp",
+      "clue": "chreombpe",
+      "hint": "Small shellfish, often grilled"
+    },
+    {
+      "number": 11,
+      "direction": "across",
+      "row": 6,
+      "col": 10,
+      "answer": "squid",
+      "clue": "sqhyed",
+      "hint": "Ten-armed creature that squirts ink"
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "jellyfish",
+      "clue": "jellyughyche",
+      "hint": "See-through sea creature that stings"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 10,
+      "answer": "starfish",
+      "clue": "sptorfeich",
+      "hint": "Five-armed sea creature"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 17,
+      "answer": "crab",
+      "clue": "kwrahbe",
+      "hint": "It walks sideways"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "shark",
+      "clue": "chahwrlk",
+      "hint": "Fish with sharp teeth and a fin"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 12,
+      "answer": "octopus",
+      "clue": "aktapoosse",
+      "hint": "Sea creature with eight arms"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 14,
+      "answer": "seal",
+      "clue": "psylle",
+      "hint": "Sea mammal that barks"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "lobster",
+      "clue": "liaabestour",
+      "hint": "Big red shellfish with claws"
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "dolphin",
+      "clue": "deaulffenne",
+      "hint": "Smart, playful sea mammal"
+    },
+    {
+      "number": 9,
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "turtle",
+      "clue": "ptirrtaill",
+      "hint": "Reptile with a shell"
+    }
+  ]
+}
